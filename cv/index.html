@@ -7,9 +7,40 @@
 
     <p class="page-eyebrow">File · Curriculum Vitae</p>
     <h1 class="page-title">Curriculum<span class="accent-dot">.</span></h1>
-    <p class="page-subtitle">There is also a <a href="/cv.pdf">one-page PDF</a>.</p>
+    <p class="page-subtitle">There is also a <a href="/cv.pdf">PDF</a>.</p>
 
-    <h2 class="page-section-heading" data-num="§ 01">Experience</h2>
+    <h2 class="page-section-heading" data-num="§ 01">Agentic engineering</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2026 to now</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="/projects/">ra-ng</a></p>
+                <p class="entry-role">Agentic radio astronomy</p>
+                <ul>
+                    <li><a href="https://github.com/gijzelaerr/rang-core" target="_blank" rel="noopener">rang-core</a> flags, calibrates and images MeerKAT data on one Rust core with a Python package and command line: one <code>pip install</code> for Linux, macOS and Windows. 4,800 commits and about 130K lines of Rust in three months.</li>
+                    <li>Built by a fleet of AI agents (Claude, Codex, Antigravity) across a workstation, a 36-core university cluster and a GPU. A coordinator agent assigns work, keeps hosts busy, gates every merge on CI and records each result, null results included.</li>
+                    <li>Every port must reproduce its upstream tool before it counts: QuartiCal's solver to 1.4e-15, identical Tricolour flags, a byte-identical casacore table writer. A tested research tool, not yet a validated replacement for CARACal.</li>
+                </ul>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2013 to now</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">S7</a></p>
+                <p class="entry-role">Industrial control systems</p>
+                <ul>
+                    <li>Maintainer of python-snap7 (889 stars, about 160K downloads a month), the main open-source Python library for Siemens S7 PLCs.</li>
+                    <li><a href="https://github.com/gijzelaerr/s7commplus-python" target="_blank" rel="noopener">s7commplus</a> for S7-1200/1500 PLCs (V1, V2 with TLS, V3), tested on real PLCs, ported by agents to C, Go, Java and Rust, with each port checked against one shared Lean 4 conformance corpus.</li>
+                    <li>More than 370 merged pull requests in 30 days across 10 repositories, run as an agent sweep that reviews, fixes and merges, while releases stay a human decision.</li>
+                </ul>
+            </div>
+        </li>
+
+    </ol>
+
+    <h2 class="page-section-heading" data-num="§ 02">Experience</h2>
     <ol class="log">
 
         <li class="entry">
@@ -18,9 +49,10 @@
                 <p class="entry-title"><a href="https://spotify.com" target="_blank" rel="noopener">Spotify</a></p>
                 <p class="entry-role">Senior Systems Engineer</p>
                 <ul>
-                    <li>On the <strong>Fabric team</strong> I built and maintained the service mesh, service discovery and the authentication and authorization between services.</li>
-                    <li>On the <strong>ATC team</strong> I developed systems at the edge for attack prevention, scraping detection and load balancing.</li>
-                    <li>Responded to high-impact incidents and maintained critical legacy systems that have been running since the early days of Spotify.</li>
+                    <li>On the <strong>Fabric team</strong> I worked on the service mesh, service discovery and the authentication between services.</li>
+                    <li>On the <strong>ATC team</strong>, edge infrastructure, I led the migration of more than 100 services from a legacy edge gateway to the newer edge platform, built AI-assisted tooling for production troubleshooting and started a Java/Netty prototype to replace the legacy client gateway.</li>
+                    <li>On cloud performance and efficiency I drive fleet-wide memory rightsizing, helped make automatic JVM tuning the default, and built self-service JVM profiling and better attribution of cloud savings.</li>
+                    <li>Work with large numbers of AI agents on production code: automated, controlled rewrites, migrations, fleet-wide scans and mutations across many repositories.</li>
                 </ul>
             </div>
         </li>
@@ -77,7 +109,7 @@
 
     </ol>
 
-    <h2 class="page-section-heading" data-num="§ 02">Education</h2>
+    <h2 class="page-section-heading" data-num="§ 03">Education</h2>
     <ol class="log">
 
         <li class="entry">
@@ -108,7 +140,7 @@
 
     </ol>
 
-    <h2 class="page-section-heading" data-num="§ 03">Certifications</h2>
+    <h2 class="page-section-heading" data-num="§ 04">Certifications</h2>
     <ol class="log">
 
         <li class="entry">
@@ -134,7 +166,7 @@
 
     </ol>
 
-    <h2 class="page-section-heading" data-num="§ 04">Languages</h2>
+    <h2 class="page-section-heading" data-num="§ 05">Languages</h2>
     <ol class="log">
         <li class="entry">
             <div class="entry-date"></div>
