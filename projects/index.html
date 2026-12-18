@@ -13,49 +13,14 @@
     <ol class="log">
 
         <li class="entry">
-            <div class="entry-date">2026</div>
+            <div class="entry-date">Sep 2026<br>to now</div>
             <div class="entry-body">
                 <p class="entry-title"><a href="https://github.com/gijzelaerr/rang-core" target="_blank" rel="noopener">ra-ng</a></p>
-                <p>Radio astronomy, next generation. I want ra-ng to become the home for agentic radio astronomy, from first steps to science-grade images. The first piece is rang-core: a Rust core with a Python package and command line that flags, calibrates and images MeerKAT data.</p>
-                <p>It contains ports of the solver from QuartiCal, the flagging strategies from Tricolour, the gridders from WSClean and ducc0, and a reader and writer for casacore tables. Each port has to reproduce the output of the original before it counts. There is also a new imager, GeMClean, and a set of Lean proofs about CLEAN.</p>
-                <p>It is a tested research demonstrator, not something to run your observatory on, and it makes no claim of novelty. Several of the research questions ended in a null result, and those are documented just like the ones that worked. "Rang" is also Dutch for rank. <a href="https://pythonic.nl/rang-core/">Documentation and tutorials</a>.</p>
-                <div class="entry-tags"><span class="entry-tag">Rust</span><span class="entry-tag">Python</span><span class="entry-tag">Lean 4</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7commplus" target="_blank" rel="noopener">s7commplus</a></p>
-                <p>A pure Python library for S7CommPlus, the protocol that Siemens S7-1200 and S7-1500 PLCs use when the old PUT/GET access is switched off. It does protocol versions V1, V2 (with TLS) and V3, reads and writes optimized data blocks by tag name, has sync and asyncio clients, and ships a server emulator for testing. It is tested against a real S7-1200, an S7-1500 and PLCSIM Advanced. <a href="https://s7commplus.readthedocs.io/" target="_blank" rel="noopener">Documentation</a>.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> 3.4</p>
-                <p>Thirteen years in, python-snap7 no longer wraps the snap7 C library. It is pure Python now, with no native dependencies, and has close to 900 stars on GitHub. It speaks the classic S7 protocol. For everything newer there is s7commplus.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/lean-s7" target="_blank" rel="noopener">lean-s7</a> and <a href="https://github.com/gijzelaerr/lean-s7commplus" target="_blank" rel="noopener">lean-s7commplus</a></p>
-                <p>The same two protocols again, this time in Lean 4. I use them to learn Lean and to get machine-checked proofs of the parts that are easy to get wrong: packet decoding, round trips and length fields. Running them against the Python libraries shows where the two disagree.</p>
-                <div class="entry-tags"><span class="entry-tag">Lean 4</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/ha-s7" target="_blank" rel="noopener">ha-s7</a></p>
-                <p>A Home Assistant integration for Siemens S7 PLCs. Tags on the PLC show up as sensors, switches and numbers. It uses python-snap7 for the older controllers and s7commplus for the newer ones.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span><span class="entry-tag">Home Assistant</span></div>
+                <p>Radio astronomy, next generation. I want ra-ng to become the home for agentic radio astronomy, from first steps to science-grade images. The first package, rang-core, takes a MeerKAT Measurement Set from raw visibilities to a calibrated image: flagging, calibration, self-calibration and imaging on one Rust core, driven from Python (<code>import rang</code>) and one command line. <code>pip install rang-core</code> gives one wheel for Linux, macOS and Windows, with no CASA, casacore or containers needed.</p>
+                <p>It ports the solver from QuartiCal, the flagging strategies from Tricolour, CARACal's calibration terms, the gridders from WSClean and ducc0, and a reader and writer for casacore tables. Each port has to reproduce the original before it counts: QuartiCal's solver to 1.4e-15, identical Tricolour flags, a casacore table writer that is byte-identical to casacore 3.8.1. Output is bit-identical from 1 to 16 threads. There is also a new imager, GeMClean, and a set of Lean proofs about CLEAN.</p>
+                <p>ra-ng is also an experiment in working fully agentic. It is built by a fleet of AI agents (Claude, Codex and Antigravity) that run in parallel on my workstation, a 36-core university server and a GPU. A coordinator agent hands out work, keeps every host busy, restarts work that died, gates each merge on CI and writes every result into a research log. In three months that produced about 4,800 commits, 130,000 lines of Rust, more than 500 research notes and six releases (v0.6.0 in December 2026).</p>
+                <p>It is a tested research tool, not yet a validated replacement for CARACal, and it claims no novelty. Several research questions ended in a null result, and those are written up just like the ones that worked. "Rang" is also Dutch for rank. <a href="https://pythonic.nl/rang-core/" target="_blank" rel="noopener">Documentation and tutorials</a> · <a href="https://github.com/gijzelaerr/rang-core/tree/main/research" target="_blank" rel="noopener">research log</a>.</p>
+                <div class="entry-tags"><span class="entry-tag">Rust</span><span class="entry-tag">Python</span><span class="entry-tag">Lean 4</span><span class="entry-tag">agents</span></div>
             </div>
         </li>
 
@@ -79,6 +44,65 @@
 
     </ol>
 
+    <h2 class="page-section-heading" data-num="S7">Industrial control systems</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2013<br>to now</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> 3.8</p>
+                <p>The open-source Python library for Siemens S7 PLCs that I have maintained since 2013: 889 stars, about 160,000 downloads a month, used in water treatment and industry. Since 2026 it no longer wraps the snap7 C library: it is pure Python with no native dependencies. It speaks the classic S7 protocol; for everything newer there is s7commplus. I told the story of maintaining it without owning a PLC at PyConZA 2024.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2026</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7commplus-python" target="_blank" rel="noopener">s7commplus</a></p>
+                <p>A pure Python library for S7CommPlus, the protocol that S7-1200 and S7-1500 PLCs use when the old PUT/GET access is switched off. It does protocol versions V1, V2 (with TLS) and V3, reads and writes optimized data blocks by tag name, has sync and asyncio clients, and ships a server emulator for testing. It is tested against a real S7-1200, an S7-1500 and PLCSIM Advanced. <a href="https://s7commplus.readthedocs.io/" target="_blank" rel="noopener">Documentation</a>.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">Dec 2026</div>
+            <div class="entry-body">
+                <p class="entry-title">S7CommPlus in four more languages</p>
+                <p>Agents ported s7commplus to <a href="https://github.com/gijzelaerr/s7commplus-c" target="_blank" rel="noopener">C with a C++ wrapper</a>, <a href="https://github.com/gijzelaerr/s7commplus-go" target="_blank" rel="noopener">Go</a>, <a href="https://github.com/gijzelaerr/s7commplus-java" target="_blank" rel="noopener">Java</a> and <a href="https://github.com/gijzelaerr/s7commplus-rust" target="_blank" rel="noopener">Rust</a>. Each is a dependency-free client with plain, SessionKey and TLS sessions, tags by name, subscriptions and alarms, and each decodes the same shared conformance corpus as the Lean version. They are tested against the s7commplus emulator so far, not yet against real PLCs.</p>
+                <div class="entry-tags"><span class="entry-tag">C</span><span class="entry-tag">Go</span><span class="entry-tag">Java</span><span class="entry-tag">Rust</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2026</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-lean" target="_blank" rel="noopener">s7-lean</a> and <a href="https://github.com/gijzelaerr/s7commplus-lean" target="_blank" rel="noopener">s7commplus-lean</a></p>
+                <p>Both protocols again in Lean 4, with machine-checked properties for the parts that are easy to get wrong: round trips, exact lengths and exactly which bytes each decoder accepts. The s7commplus-lean client reads, writes and browses real S7-1500 controllers. Its conformance corpus is the reference that every other port is tested against, and running it against the Python libraries shows where they disagree. Along the way I contribute to <a href="https://github.com/pb64-lean/tls13-lean" target="_blank" rel="noopener">tls13-lean</a>, TLS 1.3 in Lean.</p>
+                <div class="entry-tags"><span class="entry-tag">Lean 4</span><span class="entry-tag">formal verification</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2026</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-ground-truth" target="_blank" rel="noopener">s7-ground-truth</a> and <a href="https://github.com/gijzelaerr/ha-s7" target="_blank" rel="noopener">ha-s7</a></p>
+                <p>s7-ground-truth is a TIA Portal project with the values every PLC should return, so that results from different CPUs and firmware can be compared; it has been read and written on S7-300, S7-1200 and S7-1500 test PLCs. ha-s7 is a Home Assistant integration: tags on the PLC show up as sensors, switches and numbers.</p>
+                <div class="entry-tags"><span class="entry-tag">TIA Portal</span><span class="entry-tag">Home Assistant</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">Dec 2026</div>
+            <div class="entry-body">
+                <p class="entry-title">How the S7 work is built</p>
+                <p>Ten public repositories are looked after by an agent sweep: it reads new issues, reviews and merges pull requests, fixes bugs and drafts answers for the community chat. In the 30 days to mid-December that came to nearly 380 merged pull requests of my own. Releases stay a human decision.</p>
+                <div class="entry-tags"><span class="entry-tag">agents</span></div>
+            </div>
+        </li>
+
+    </ol>
+
     <h2 class="page-section-heading" data-num="2022+">Spotify</h2>
     <ol class="log">
 
@@ -86,7 +110,8 @@
             <div class="entry-date">2022 to now</div>
             <div class="entry-body">
                 <p class="entry-title">Edge &amp; service-mesh infrastructure at Spotify</p>
-                <p>On the Fabric team: service mesh, service discovery and authentication between services. On the ATC team: the systems at the edge, for attack prevention, scraping detection and load balancing. And now and then an incident call at 3 a.m.</p>
+                <p>Three teams. Fabric: service mesh, service discovery and authentication between services. ATC, the edge: moving 100+ services to the newer edge platform, AI tooling for production troubleshooting and a Java/Netty prototype to replace the legacy client gateway. Then cloud performance and efficiency: fleet-wide memory rightsizing, automatic JVM tuning by default and self-service JVM profiling.</p>
+                <p>Along the way I learned to work with large numbers of AI agents to do automated and controlled rewrites, scans and mutations at scale. And now and then an incident call at 3 a.m.</p>
                 <div class="entry-tags"><span class="entry-tag">Envoy</span><span class="entry-tag">Java</span><span class="entry-tag">Go</span><span class="entry-tag">Kubernetes</span></div>
             </div>
         </li>
