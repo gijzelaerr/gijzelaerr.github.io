@@ -1,0 +1,20 @@
+{% include header.html %}
+
+<article class="page post">
+
+    <p class="page-eyebrow">Writing · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+    <h1 class="page-title">{{ page.title }}</h1>
+    <p class="page-subtitle">{{ page.description }}</p>
+
+    <div class="post-body">
+{{ content }}
+    </div>
+
+    <footer class="post-footer">
+        {% if page.original_url %}<p>First published on <a href="{{ page.original_url }}" target="_blank" rel="noopener">{{ page.original_name }}</a>.</p>{% endif %}
+        <a class="deck-back" href="/writing/">← All writing</a>
+    </footer>
+
+</article>
+
+{% include footer.html %}
