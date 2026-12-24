@@ -1,7 +1,7 @@
 [
   {
     "slug": "suske-wiske",
-    "file": "suske-wiske.mp3",
+    "file": "/music/audio/suske-wiske.mp3",
     "title": "Suske & Wiske",
     "date": "2014-07-30",
     "year": 2014,
@@ -9,11 +9,13 @@
     "genre": "triphop",
     "url": "https://soundcloud.com/gijzelaerr/suske-wiske",
     "playlists": [],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "4:37",
+    "tags": []
   },
   {
     "slug": "blonde-diesel",
-    "file": "blonde-diesel.mp3",
+    "file": "/music/audio/blonde-diesel.mp3",
     "title": "Sometimes I feel like",
     "date": "2013-08-14",
     "year": 2013,
@@ -23,11 +25,13 @@
     "playlists": [
       "best"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "4:27",
+    "tags": []
   },
   {
     "slug": "15shizz",
-    "file": "15shizz.mp3",
+    "file": "/music/audio/15shizz.mp3",
     "title": "15shizz",
     "date": "2013-07-04",
     "year": 2008,
@@ -37,11 +41,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "1:55",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "cant-stand-the-pain",
-    "file": "cant-stand-the-pain.mp3",
+    "file": "/music/audio/cant-stand-the-pain.mp3",
     "title": "Can't stand the pain",
     "date": "2013-07-04",
     "year": 1999,
@@ -52,11 +60,16 @@
     "playlists": [
       "relax"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "5:43",
+    "note": "Made with my brother Frans Molenaar.",
+    "tags": [
+      "relax"
+    ]
   },
   {
     "slug": "aboulia",
-    "file": "aboulia.mp3",
+    "file": "/music/audio/aboulia.mp3",
     "title": "aboulia",
     "date": "2013-07-04",
     "year": 2009,
@@ -66,11 +79,13 @@
     "playlists": [
       "beat"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "4:28",
+    "tags": []
   },
   {
     "slug": "bog",
-    "file": "bog.mp3",
+    "file": "/music/audio/bog.mp3",
     "title": "bog",
     "date": "2013-07-04",
     "year": 2002,
@@ -80,11 +95,15 @@
     "playlists": [
       "relax"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "7:09",
+    "tags": [
+      "relax"
+    ]
   },
   {
     "slug": "classic",
-    "file": "classic.mp3",
+    "file": "/music/audio/classic.mp3",
     "title": "classic",
     "date": "2013-07-04",
     "duration": 366.1,
@@ -93,11 +112,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "6:06",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "club",
-    "file": "club.mp3",
+    "file": "/music/audio/club.mp3",
     "title": "club",
     "date": "2013-07-04",
     "duration": 180.4,
@@ -106,22 +129,26 @@
     "playlists": [
       "beat"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:00",
+    "tags": []
   },
   {
     "slug": "dnb",
-    "file": "dnb.mp3",
+    "file": "/music/audio/dnb.mp3",
     "title": "dnb",
     "date": "2013-07-04",
     "duration": 203.2,
     "genre": "Electronic",
     "url": "https://soundcloud.com/gijzelaerr/dnb",
     "playlists": [],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:23",
+    "tags": []
   },
   {
     "slug": "freedom",
-    "file": "freedom.mp3",
+    "file": "/music/audio/freedom.mp3",
     "title": "freedom",
     "date": "2013-07-04",
     "year": 2008,
@@ -131,11 +158,13 @@
     "playlists": [
       "beat"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "5:16",
+    "tags": []
   },
   {
     "slug": "instrumental",
-    "file": "instrumental.mp3",
+    "file": "/music/audio/instrumental.mp3",
     "title": "instrumental",
     "date": "2013-07-04",
     "year": 1999,
@@ -145,11 +174,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "2:58",
+    "tags": []
   },
   {
     "slug": "jungle2",
-    "file": "jungle2.mp3",
+    "file": "/music/audio/jungle2.mp3",
     "title": "jungle2",
     "date": "2013-07-04",
     "year": 2000,
@@ -159,11 +190,15 @@
     "playlists": [
       "d-b"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "2:45",
+    "tags": [
+      "drum & bass"
+    ]
   },
   {
     "slug": "krch",
-    "file": "krch.mp3",
+    "file": "/music/audio/krch.mp3",
     "title": "krch",
     "date": "2013-07-04",
     "duration": 220.3,
@@ -172,11 +207,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:40",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "lucy",
-    "file": "lucy.mp3",
+    "file": "/music/audio/lucy.mp3",
     "title": "lucy",
     "date": "2013-07-04",
     "year": 1999,
@@ -186,11 +225,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "4:13",
+    "tags": []
   },
   {
     "slug": "psy-chill",
-    "file": "psy-chill.mp3",
+    "file": "/music/audio/psy-chill.mp3",
     "title": "psy-chill",
     "date": "2013-07-04",
     "duration": 207.9,
@@ -199,11 +240,13 @@
     "playlists": [
       "beat"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:28",
+    "tags": []
   },
   {
     "slug": "reshapers",
-    "file": "reshapers.mp3",
+    "file": "/music/audio/reshapers.mp3",
     "title": "reshapers",
     "date": "2013-07-04",
     "year": 2008,
@@ -213,11 +256,15 @@
     "playlists": [
       "relax"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "4:54",
+    "tags": [
+      "relax"
+    ]
   },
   {
     "slug": "shapers",
-    "file": "shapers.m4a",
+    "file": "/music/audio/shapers.m4a",
     "title": "shapers",
     "date": "2013-07-04",
     "year": 2008,
@@ -227,11 +274,15 @@
     "playlists": [
       "relax"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "5:27",
+    "tags": [
+      "relax"
+    ]
   },
   {
     "slug": "troep",
-    "file": "troep.mp3",
+    "file": "/music/audio/troep.mp3",
     "title": "troep",
     "date": "2013-07-04",
     "year": 2008,
@@ -241,11 +292,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "1:29",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "wrong",
-    "file": "wrong.mp3",
+    "file": "/music/audio/wrong.mp3",
     "title": "wrong",
     "date": "2013-07-04",
     "duration": 108.0,
@@ -254,11 +309,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "1:48",
+    "tags": []
   },
   {
     "slug": "cassiopeia-a",
-    "file": "cassiopeia-a.mp3",
+    "file": "/music/audio/cassiopeia-a.mp3",
     "title": "Cassiopeia A",
     "date": "2012-12-18",
     "duration": 273.4,
@@ -268,11 +325,16 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "4:33",
+    "note": "Made with Rene Harmsen.",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "jazz",
-    "file": "jazz.mp3",
+    "file": "/music/audio/jazz.mp3",
     "title": "Jazz",
     "date": "2012-12-09",
     "year": 2000,
@@ -281,11 +343,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "3:27",
+    "tags": []
   },
   {
     "slug": "joyf4",
-    "file": "joyf4.mp3",
+    "file": "/music/audio/joyf4.mp3",
     "title": "Joyf4",
     "date": "2012-12-09",
     "year": 2001,
@@ -294,11 +358,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "1:01",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "jungle",
-    "file": "jungle.mp3",
+    "file": "/music/audio/jungle.mp3",
     "title": "Jungle",
     "date": "2012-12-09",
     "year": 2001,
@@ -307,11 +375,15 @@
     "playlists": [
       "d-b"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "4:49",
+    "tags": [
+      "drum & bass"
+    ]
   },
   {
     "slug": "not-ending",
-    "file": "not-ending.mp3",
+    "file": "/music/audio/not-ending.mp3",
     "title": "Not ending",
     "date": "2012-12-09",
     "duration": 187.3,
@@ -319,11 +391,15 @@
     "playlists": [
       "relax"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:07",
+    "tags": [
+      "relax"
+    ]
   },
   {
     "slug": "psycho",
-    "file": "psycho.mp3",
+    "file": "/music/audio/psycho.mp3",
     "title": "Psycho",
     "date": "2012-12-09",
     "year": 2001,
@@ -332,11 +408,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "original tracker module"
+    "source": "original tracker module",
+    "length": "4:29",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "slechte-adem",
-    "file": "slechte-adem.mp3",
+    "file": "/music/audio/slechte-adem.mp3",
     "title": "Slechte adem",
     "date": "2012-12-09",
     "duration": 162.1,
@@ -344,11 +424,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "2:42",
+    "tags": []
   },
   {
     "slug": "voyage",
-    "file": "voyage.mp3",
+    "file": "/music/audio/voyage.mp3",
     "title": "Voyage",
     "date": "2012-12-09",
     "duration": 182.8,
@@ -356,11 +438,15 @@
     "playlists": [
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:03",
+    "tags": [
+      "idm"
+    ]
   },
   {
     "slug": "rerouter-2012-08-13",
-    "file": "rerouter-2012-08-13.mp3",
+    "file": "/music/audio/rerouter-2012-08-13.mp3",
     "title": "Rerouter",
     "date": "2012-08-13",
     "year": 2012,
@@ -369,11 +455,13 @@
     "playlists": [
       "beat"
     ],
-    "source": "original file"
+    "source": "original file",
+    "length": "1:30",
+    "tags": []
   },
   {
     "slug": "keycard",
-    "file": "keycard.mp3",
+    "file": "/music/audio/keycard.mp3",
     "title": "Keycard",
     "date": "2012-07-30",
     "year": 2007,
@@ -385,11 +473,15 @@
       "best",
       "d-b"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "6:03",
+    "tags": [
+      "drum & bass"
+    ]
   },
   {
     "slug": "post-nye-stress",
-    "file": "post-nye-stress.mp3",
+    "file": "/music/audio/post-nye-stress.mp3",
     "title": "Post NYE stress",
     "date": "2012-07-30",
     "duration": 208.3,
@@ -399,22 +491,29 @@
       "relax",
       "idm"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:28",
+    "tags": [
+      "relax",
+      "idm"
+    ]
   },
   {
     "slug": "worst",
-    "file": "worst.mp3",
+    "file": "/music/audio/worst.mp3",
     "title": "Worst",
     "date": "2011-12-09",
     "duration": 62.4,
     "description": "Ook zo'n zin in worst?",
     "url": "https://soundcloud.com/gijzelaerr/worst",
     "playlists": [],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "1:02",
+    "tags": []
   },
   {
     "slug": "greekie",
-    "file": "greekie.mp3",
+    "file": "/music/audio/greekie.mp3",
     "title": "Greekie",
     "date": "2011-09-21",
     "duration": 191.9,
@@ -422,11 +521,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:12",
+    "tags": []
   },
   {
-    "slug": "ontzettende-teringzooi",
-    "file": "ontzettende-teringzooi.mp3",
+    "slug": "manuchausqatsi",
+    "file": "/music/audio/manuchausqatsi.mp3",
     "title": "Manuchausqatsi",
     "date": "2011-09-21",
     "duration": 217.2,
@@ -435,11 +536,13 @@
     "playlists": [
       "sampling"
     ],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "3:37",
+    "tags": []
   },
   {
     "slug": "bike",
-    "file": "bike.mp3",
+    "file": "/music/audio/bike.mp3",
     "title": "Bike",
     "date": "2009-11-29",
     "year": 2009,
@@ -450,11 +553,13 @@
       "best",
       "beat"
     ],
-    "source": "original file"
+    "source": "original file",
+    "length": "5:40",
+    "tags": []
   },
   {
     "slug": "flesh-chopper",
-    "file": "flesh-chopper.mp3",
+    "file": "/music/audio/flesh-chopper.mp3",
     "title": "Flesh Chopper",
     "date": "2009-01-10",
     "year": 2008,
@@ -462,6 +567,8 @@
     "description": "A song I created, but not completely finished... Justed wanted to get some feedback.",
     "url": "https://soundcloud.com/gijzelaerr/flesh-chopper",
     "playlists": [],
-    "source": "SoundCloud copy"
+    "source": "SoundCloud copy",
+    "length": "5:20",
+    "tags": []
   }
 ]

@@ -1,0 +1,102 @@
+---
+title: Music
+description: "Electronic music by Gijs Molenaar, as Geistwerk."
+---
+
+{% include header.html %}
+
+<article class="page music">
+
+    <p class="page-eyebrow">File · Geistwerk</p>
+    <h1 class="page-title">Music<span class="accent-dot">.</span></h1>
+    <p class="page-subtitle">Electronic music I made as Geistwerk, from trackers in the nineties to Ableton later on. Also on <a href="https://soundcloud.com/gijzelaerr" target="_blank" rel="noopener">SoundCloud</a>.</p>
+
+    {% assign dated = site.data.tracks | where_exp: "t", "t.year" | sort: "year" | reverse %}
+    {% assign undated = site.data.tracks | where_exp: "t", "t.year == nil" %}
+    <h2 class="page-section-heading" data-num="{{ dated.size }} tracks">1999 to 2014</h2>
+    <ul class="tracks">
+        {% for t in dated %}{% include track.html track=t %}{% endfor %}
+    </ul>
+
+    <h2 class="page-section-heading" data-num="{{ undated.size }} tracks">Year unknown</h2>
+    <ul class="tracks">
+        {% for t in undated %}{% include track.html track=t %}{% endfor %}
+    </ul>
+
+</article>
+
+<div class="player" id="player" hidden>
+    <button class="player-toggle" type="button" aria-label="Pause"></button>
+    <span class="player-title" aria-live="polite"></span>
+    <input class="player-seek" type="range" min="0" max="1000" value="0" aria-label="Position">
+    <span class="player-time">0:00</span>
+    <audio preload="none"></audio>
+</div>
+
+<script>
+    (function () {
+        var player = document.getElementById('player');
+        var audio = player.querySelector('audio');
+        var toggle = player.querySelector('.player-toggle');
+        var title = player.querySelector('.player-title');
+        var seek = player.querySelector('.player-seek');
+        var time = player.querySelector('.player-time');
+        var links = Array.prototype.slice.call(document.querySelectorAll('.track-play'));
+        var current = -1;
+
+        function clock(s) {
+            s = Math.floor(s || 0);
+            return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+        }
+        function paint() {
+            var playing = !audio.paused && !audio.ended;
+            toggle.classList.toggle('is-playing', playing);
+            toggle.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+            links.forEach(function (l, i) {
+                var on = i === current;
+                l.classList.toggle('is-current', on);
+                l.classList.toggle('is-playing', on && playing);
+                l.setAttribute('aria-label', (on && playing ? 'Pause ' : 'Play ') + l.dataset.title);
+            });
+        }
+        function start() {
+            var p = audio.play();
+            if (p) p.catch(function (e) {
+                if (e.name !== 'AbortError') title.textContent = 'Could not play ' + links[current].dataset.title;
+            });
+        }
+        function playPause() { if (audio.paused) start(); else audio.pause(); }
+        function load(i) {
+            current = i;
+            audio.src = links[i].href;
+            title.textContent = links[i].dataset.title;
+            seek.value = 0;
+            time.textContent = '0:00';
+            player.hidden = false;
+            start();
+        }
+
+        links.forEach(function (l, i) {
+            l.addEventListener('click', function (e) {
+                e.preventDefault();
+                if (i === current) playPause(); else load(i);
+            });
+        });
+        toggle.addEventListener('click', playPause);
+        seek.addEventListener('input', function () {
+            if (isFinite(audio.duration)) audio.currentTime = audio.duration * seek.value / 1000;
+        });
+        audio.addEventListener('timeupdate', function () {
+            if (isFinite(audio.duration)) seek.value = 1000 * audio.currentTime / audio.duration;
+            time.textContent = clock(audio.currentTime);
+        });
+        audio.addEventListener('ended', function () {
+            if (current + 1 < links.length) load(current + 1); else paint();
+        });
+        audio.addEventListener('play', paint);
+        audio.addEventListener('pause', paint);
+        paint();
+    })();
+</script>
+
+{% include footer.html %}

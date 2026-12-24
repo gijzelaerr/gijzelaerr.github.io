@@ -1,0 +1,10 @@
+{% assign t = include.track %}
+        <li class="track" id="{{ t.slug }}">
+            <a class="track-play" href="{{ t.file }}" data-title="{{ t.title | escape }}">
+                <span class="track-title">{{ t.title | escape }}</span>
+            </a>
+            <span class="entry-tags">{% for tag in t.tags %}<span class="entry-tag">{{ tag | escape }}</span>{% endfor %}</span>
+            <span class="track-year">{{ t.year }}</span>
+            <span class="track-length">{{ t.length }}</span>
+            {% if t.note %}<span class="track-note">{{ t.note | escape }}</span>{% endif %}
+        </li>
