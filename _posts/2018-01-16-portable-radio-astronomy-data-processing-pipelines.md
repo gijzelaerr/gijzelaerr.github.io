@@ -75,7 +75,55 @@ For developing and deployment of our three pipelines we have used the reference 
 
 A CWL command definition looks like this:
 
-*The code example was an embed that did not survive the move. It is still in the [original post](https://medium.com/@gijzelaerr/portable-radio-astronomy-data-processing-pipelines-4e6ba8b00ca3).*
+```yaml
+cwlVersion: v1.0
+class: CommandLineTool
+
+baseCommand: wsclean
+
+hints:
+  DockerRequirement:
+      dockerImageId: gijzelaerr/spiel
+
+inputs:
+  ms:
+    type: Directory
+    inputBinding:
+      position: 4
+
+  size_x:
+    type: int
+    default: 512
+
+  size_y:
+    type: int
+    default: 512
+
+  scale:
+    type: string
+    default: 1asec
+    inputBinding:
+      prefix: -scale
+
+arguments:
+ - valueFrom: -size
+   position: 1
+ - valueFrom: $(inputs.size_x)
+   position: 2
+ - valueFrom: $(inputs.size_y)
+   position: 3
+
+outputs:
+  dirty:
+    type: File
+    outputBinding:
+      glob: wsclean-dirty.fits
+
+  image:
+    type: File
+    outputBinding:
+      glob: wsclean-image.fits
+```
 
 This is the simplified CWL definition for the WSClean program. It assumes the `wsclean` command is available on your target platform, or inside the specified Docker container. As suggested in the file, the Docker image id is a ‘hint’, and not a strict requirement. When this CWL file is executed and the user indicates Docker should be used, this program will be run inside that container.
 
