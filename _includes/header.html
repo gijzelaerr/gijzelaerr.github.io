@@ -3,27 +3,29 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Pythonic, the lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer.">
+    <meta name="description" content="{{ page.description | default: "Pythonic, the lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer." | escape }}">
     <meta name="author" content="Gijs Molenaar">
     <meta name="theme-color" content="#060912">
     <meta name="color-scheme" content="dark">
 
-    <title>Pythonic | Gijs Molenaar</title>
+    <title>{% if page.title %}{{ page.title | escape }} | Gijs Molenaar{% else %}Pythonic | Gijs Molenaar{% endif %}</title>
 
     <link rel="canonical" href="https://pythonic.nl{{ page.url }}">
 
     <meta property="og:site_name" content="Pythonic">
-    <meta property="og:title" content="Pythonic | Gijs Molenaar">
-    <meta property="og:description" content="The lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer.">
-    <meta property="og:type" content="website">
+    <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} | Gijs Molenaar{% else %}Pythonic | Gijs Molenaar{% endif %}">
+    <meta property="og:description" content="{{ page.description | default: "The lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer." | escape }}">
+    <meta property="og:type" content="{% if page.layout == "post" %}article{% else %}website{% endif %}">
     <meta property="og:url" content="https://pythonic.nl{{ page.url }}">
-    <meta property="og:image" content="https://pythonic.nl/images/pythonic400.png">
+    <meta property="og:image" content="https://pythonic.nl{{ page.image | default: "/images/pythonic400.png" }}">
     <meta property="og:locale" content="en_US">
 
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Pythonic | Gijs Molenaar">
-    <meta name="twitter:description" content="The lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer.">
-    <meta name="twitter:image" content="https://pythonic.nl/images/pythonic400.png">
+    <meta name="twitter:card" content="{% if page.image %}summary_large_image{% else %}summary{% endif %}">
+    <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }} | Gijs Molenaar{% else %}Pythonic | Gijs Molenaar{% endif %}">
+    <meta name="twitter:description" content="{{ page.description | default: "The lab of Gijs Molenaar. Systems engineer at Spotify, radio astronomer, occasional brewer." | escape }}">
+    <meta name="twitter:image" content="https://pythonic.nl{{ page.image | default: "/images/pythonic400.png" }}">
+
+    <link rel="alternate" type="application/atom+xml" title="Pythonic | Gijs Molenaar" href="/feed.xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +51,7 @@
     <div class="nav-menu" id="nav-menu">
         <ul class="nav-links">
             <li><a href="/projects/">Projects</a></li>
+            <li><a href="/writing/">Writing</a></li>
             <li><a href="/cv/">CV</a></li>
             <li><a href="/publications/">Publications</a></li>
             <li><a href="/presentations/">Presentations</a></li>

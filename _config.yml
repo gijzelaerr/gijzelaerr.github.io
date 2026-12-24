@@ -3,6 +3,17 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+title: "Pythonic | Gijs Molenaar"
+description: "Posts by Gijs Molenaar about software, AI and radio astronomy."
+author:
+  name: Gijs Molenaar
 url: "https://pythonic.nl"
+permalink: /writing/:title/
 plugins:
   - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
