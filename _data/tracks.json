@@ -1,0 +1,574 @@
+[
+  {
+    "slug": "suske-wiske",
+    "file": "/music/audio/suske-wiske.mp3",
+    "title": "Suske & Wiske",
+    "date": "2014-07-30",
+    "year": 2014,
+    "duration": 276.7,
+    "genre": "triphop",
+    "url": "https://soundcloud.com/gijzelaerr/suske-wiske",
+    "playlists": [],
+    "source": "SoundCloud copy",
+    "length": "4:37",
+    "tags": []
+  },
+  {
+    "slug": "blonde-diesel",
+    "file": "/music/audio/blonde-diesel.mp3",
+    "title": "Sometimes I feel like",
+    "date": "2013-08-14",
+    "year": 2013,
+    "duration": 266.7,
+    "genre": "blonde diesel",
+    "url": "https://soundcloud.com/gijzelaerr/blonde-diesel",
+    "playlists": [
+      "best"
+    ],
+    "source": "SoundCloud copy",
+    "length": "4:27",
+    "tags": []
+  },
+  {
+    "slug": "15shizz",
+    "file": "/music/audio/15shizz.mp3",
+    "title": "15shizz",
+    "date": "2013-07-04",
+    "year": 2008,
+    "duration": 114.9,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/15shizz",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "1:55",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "cant-stand-the-pain",
+    "file": "/music/audio/cant-stand-the-pain.mp3",
+    "title": "Can't stand the pain",
+    "date": "2013-07-04",
+    "year": 1999,
+    "duration": 342.9,
+    "genre": "Electronic",
+    "description": "made with my brother Frans Molenaar\n\nhttp://frans.molenaar.nu/",
+    "url": "https://soundcloud.com/gijzelaerr/cant-stand-the-pain",
+    "playlists": [
+      "relax"
+    ],
+    "source": "original tracker module",
+    "length": "5:43",
+    "note": "Made with my brother Frans Molenaar.",
+    "tags": [
+      "relax"
+    ]
+  },
+  {
+    "slug": "aboulia",
+    "file": "/music/audio/aboulia.mp3",
+    "title": "aboulia",
+    "date": "2013-07-04",
+    "year": 2009,
+    "duration": 267.5,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/aboulia",
+    "playlists": [
+      "beat"
+    ],
+    "source": "SoundCloud copy",
+    "length": "4:28",
+    "tags": []
+  },
+  {
+    "slug": "bog",
+    "file": "/music/audio/bog.mp3",
+    "title": "bog",
+    "date": "2013-07-04",
+    "year": 2002,
+    "duration": 429.3,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/bog",
+    "playlists": [
+      "relax"
+    ],
+    "source": "SoundCloud copy",
+    "length": "7:09",
+    "tags": [
+      "relax"
+    ]
+  },
+  {
+    "slug": "classic",
+    "file": "/music/audio/classic.mp3",
+    "title": "classic",
+    "date": "2013-07-04",
+    "duration": 366.1,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/classic",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "6:06",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "club",
+    "file": "/music/audio/club.mp3",
+    "title": "club",
+    "date": "2013-07-04",
+    "duration": 180.4,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/club",
+    "playlists": [
+      "beat"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:00",
+    "tags": []
+  },
+  {
+    "slug": "dnb",
+    "file": "/music/audio/dnb.mp3",
+    "title": "dnb",
+    "date": "2013-07-04",
+    "duration": 203.2,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/dnb",
+    "playlists": [],
+    "source": "SoundCloud copy",
+    "length": "3:23",
+    "tags": []
+  },
+  {
+    "slug": "freedom",
+    "file": "/music/audio/freedom.mp3",
+    "title": "freedom",
+    "date": "2013-07-04",
+    "year": 2008,
+    "duration": 315.5,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/freedom",
+    "playlists": [
+      "beat"
+    ],
+    "source": "SoundCloud copy",
+    "length": "5:16",
+    "tags": []
+  },
+  {
+    "slug": "instrumental",
+    "file": "/music/audio/instrumental.mp3",
+    "title": "instrumental",
+    "date": "2013-07-04",
+    "year": 1999,
+    "duration": 178.5,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/instrumental",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "SoundCloud copy",
+    "length": "2:58",
+    "tags": []
+  },
+  {
+    "slug": "jungle2",
+    "file": "/music/audio/jungle2.mp3",
+    "title": "jungle2",
+    "date": "2013-07-04",
+    "year": 2000,
+    "duration": 164.8,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/jungle2",
+    "playlists": [
+      "d-b"
+    ],
+    "source": "SoundCloud copy",
+    "length": "2:45",
+    "tags": [
+      "drum & bass"
+    ]
+  },
+  {
+    "slug": "krch",
+    "file": "/music/audio/krch.mp3",
+    "title": "krch",
+    "date": "2013-07-04",
+    "duration": 220.3,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/krch",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:40",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "lucy",
+    "file": "/music/audio/lucy.mp3",
+    "title": "lucy",
+    "date": "2013-07-04",
+    "year": 1999,
+    "duration": 253.1,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/lucy",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "original tracker module",
+    "length": "4:13",
+    "tags": []
+  },
+  {
+    "slug": "psy-chill",
+    "file": "/music/audio/psy-chill.mp3",
+    "title": "psy-chill",
+    "date": "2013-07-04",
+    "duration": 207.9,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/psy-chill",
+    "playlists": [
+      "beat"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:28",
+    "tags": []
+  },
+  {
+    "slug": "reshapers",
+    "file": "/music/audio/reshapers.mp3",
+    "title": "reshapers",
+    "date": "2013-07-04",
+    "year": 2008,
+    "duration": 293.9,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/reshapers",
+    "playlists": [
+      "relax"
+    ],
+    "source": "SoundCloud copy",
+    "length": "4:54",
+    "tags": [
+      "relax"
+    ]
+  },
+  {
+    "slug": "shapers",
+    "file": "/music/audio/shapers.m4a",
+    "title": "shapers",
+    "date": "2013-07-04",
+    "year": 2008,
+    "duration": 326.9,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/shapers",
+    "playlists": [
+      "relax"
+    ],
+    "source": "SoundCloud copy",
+    "length": "5:27",
+    "tags": [
+      "relax"
+    ]
+  },
+  {
+    "slug": "troep",
+    "file": "/music/audio/troep.mp3",
+    "title": "troep",
+    "date": "2013-07-04",
+    "year": 2008,
+    "duration": 89.2,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/troep",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "1:29",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "wrong",
+    "file": "/music/audio/wrong.mp3",
+    "title": "wrong",
+    "date": "2013-07-04",
+    "duration": 108.0,
+    "genre": "Electronic",
+    "url": "https://soundcloud.com/gijzelaerr/wrong",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "SoundCloud copy",
+    "length": "1:48",
+    "tags": []
+  },
+  {
+    "slug": "cassiopeia-a",
+    "file": "/music/audio/cassiopeia-a.mp3",
+    "title": "Cassiopeia A",
+    "date": "2012-12-18",
+    "duration": 273.4,
+    "genre": "Electronica",
+    "description": "Old song that i'm trying to finish. Made together with Rene Harmsen.",
+    "url": "https://soundcloud.com/gijzelaerr/cassiopeia-a",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "4:33",
+    "note": "Made with Rene Harmsen.",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "jazz",
+    "file": "/music/audio/jazz.mp3",
+    "title": "Jazz",
+    "date": "2012-12-09",
+    "year": 2000,
+    "duration": 206.9,
+    "url": "https://soundcloud.com/gijzelaerr/jazz",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "original tracker module",
+    "length": "3:27",
+    "tags": []
+  },
+  {
+    "slug": "joyf4",
+    "file": "/music/audio/joyf4.mp3",
+    "title": "Joyf4",
+    "date": "2012-12-09",
+    "year": 2001,
+    "duration": 60.7,
+    "url": "https://soundcloud.com/gijzelaerr/joyf4",
+    "playlists": [
+      "idm"
+    ],
+    "source": "original tracker module",
+    "length": "1:01",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "jungle",
+    "file": "/music/audio/jungle.mp3",
+    "title": "Jungle",
+    "date": "2012-12-09",
+    "year": 2001,
+    "duration": 288.7,
+    "url": "https://soundcloud.com/gijzelaerr/jungle",
+    "playlists": [
+      "d-b"
+    ],
+    "source": "original tracker module",
+    "length": "4:49",
+    "tags": [
+      "drum & bass"
+    ]
+  },
+  {
+    "slug": "not-ending",
+    "file": "/music/audio/not-ending.mp3",
+    "title": "Not ending",
+    "date": "2012-12-09",
+    "duration": 187.3,
+    "url": "https://soundcloud.com/gijzelaerr/not-ending",
+    "playlists": [
+      "relax"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:07",
+    "tags": [
+      "relax"
+    ]
+  },
+  {
+    "slug": "psycho",
+    "file": "/music/audio/psycho.mp3",
+    "title": "Psycho",
+    "date": "2012-12-09",
+    "year": 2001,
+    "duration": 268.9,
+    "url": "https://soundcloud.com/gijzelaerr/psycho",
+    "playlists": [
+      "idm"
+    ],
+    "source": "original tracker module",
+    "length": "4:29",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "slechte-adem",
+    "file": "/music/audio/slechte-adem.mp3",
+    "title": "Slechte adem",
+    "date": "2012-12-09",
+    "duration": 162.1,
+    "url": "https://soundcloud.com/gijzelaerr/slechte-adem",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "SoundCloud copy",
+    "length": "2:42",
+    "tags": []
+  },
+  {
+    "slug": "voyage",
+    "file": "/music/audio/voyage.mp3",
+    "title": "Voyage",
+    "date": "2012-12-09",
+    "duration": 182.8,
+    "url": "https://soundcloud.com/gijzelaerr/voyage",
+    "playlists": [
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:03",
+    "tags": [
+      "idm"
+    ]
+  },
+  {
+    "slug": "rerouter-2012-08-13",
+    "file": "/music/audio/rerouter-2012-08-13.mp3",
+    "title": "Rerouter",
+    "date": "2012-08-13",
+    "year": 2012,
+    "duration": 90.4,
+    "url": "https://soundcloud.com/gijzelaerr/rerouter-2012-08-13",
+    "playlists": [
+      "beat"
+    ],
+    "source": "original file",
+    "length": "1:30",
+    "tags": []
+  },
+  {
+    "slug": "keycard",
+    "file": "/music/audio/keycard.mp3",
+    "title": "Keycard",
+    "date": "2012-07-30",
+    "year": 2007,
+    "duration": 362.9,
+    "genre": "Drum & Bass",
+    "description": "made in 2007",
+    "url": "https://soundcloud.com/gijzelaerr/keycard",
+    "playlists": [
+      "best",
+      "d-b"
+    ],
+    "source": "SoundCloud copy",
+    "length": "6:03",
+    "tags": [
+      "drum & bass"
+    ]
+  },
+  {
+    "slug": "post-nye-stress",
+    "file": "/music/audio/post-nye-stress.mp3",
+    "title": "Post NYE stress",
+    "date": "2012-07-30",
+    "duration": 208.3,
+    "url": "https://soundcloud.com/gijzelaerr/post-nye-stress",
+    "playlists": [
+      "best",
+      "relax",
+      "idm"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:28",
+    "tags": [
+      "relax",
+      "idm"
+    ]
+  },
+  {
+    "slug": "worst",
+    "file": "/music/audio/worst.mp3",
+    "title": "Worst",
+    "date": "2011-12-09",
+    "duration": 62.4,
+    "description": "Ook zo'n zin in worst?",
+    "url": "https://soundcloud.com/gijzelaerr/worst",
+    "playlists": [],
+    "source": "SoundCloud copy",
+    "length": "1:02",
+    "tags": []
+  },
+  {
+    "slug": "greekie",
+    "file": "/music/audio/greekie.mp3",
+    "title": "Greekie",
+    "date": "2011-09-21",
+    "duration": 191.9,
+    "url": "https://soundcloud.com/gijzelaerr/greekie",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:12",
+    "tags": []
+  },
+  {
+    "slug": "manuchausqatsi",
+    "file": "/music/audio/manuchausqatsi.mp3",
+    "title": "Manuchausqatsi",
+    "date": "2011-09-21",
+    "duration": 217.2,
+    "description": "hopppppaaaa",
+    "url": "https://soundcloud.com/gijzelaerr/ontzettende-teringzooi",
+    "playlists": [
+      "sampling"
+    ],
+    "source": "SoundCloud copy",
+    "length": "3:37",
+    "tags": []
+  },
+  {
+    "slug": "bike",
+    "file": "/music/audio/bike.mp3",
+    "title": "Bike",
+    "date": "2009-11-29",
+    "year": 2009,
+    "duration": 339.7,
+    "description": "My new song, I think it is finished. If you have some suggestions, please let me know.",
+    "url": "https://soundcloud.com/gijzelaerr/bike",
+    "playlists": [
+      "best",
+      "beat"
+    ],
+    "source": "original file",
+    "length": "5:40",
+    "tags": []
+  },
+  {
+    "slug": "flesh-chopper",
+    "file": "/music/audio/flesh-chopper.mp3",
+    "title": "Flesh Chopper",
+    "date": "2009-01-10",
+    "year": 2008,
+    "duration": 319.8,
+    "description": "A song I created, but not completely finished... Justed wanted to get some feedback.",
+    "url": "https://soundcloud.com/gijzelaerr/flesh-chopper",
+    "playlists": [],
+    "source": "SoundCloud copy",
+    "length": "5:20",
+    "tags": []
+  }
+]
