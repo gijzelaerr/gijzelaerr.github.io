@@ -3,17 +3,24 @@ title: "Helping out in the search for aliens"
 date: 2018-09-28 09:52:39 +0000
 description: "Packaging the software that Breakthrough Listen uses to search for extraterrestrial intelligence."
 tags: [Radio astronomy, KERN]
+image: /images/writing/helping-out-in-the-search-for-aliens/1.jpg
 original_name: Medium
 original_url: https://medium.com/@gijzelaerr/helping-out-in-the-search-for-aliens-88617d1fa43e
 ---
 
 Earlier this year I received an e-mail from Andrew Siemion, Director of the Berkeley SETI research centre. He requested my assistance in improving their software deployment strategy on HPC infrastructure.
 
-{% comment %} image missing: images/writing/helping-out-in-the-search-for-aliens/1.jpg {% endcomment %}
+<figure>
+    <img src="/images/writing/helping-out-in-the-search-for-aliens/1.jpg" alt="Screenshot of the SETI@home screensaver with a colourful signal graph" loading="lazy">
+    <figcaption>searching for aliens at home</figcaption>
+</figure>
 
 How ridiculously awesome is that! Back in the time when I was still young and innocent and I just started to explore the possibilities of computers I have spent significant amounts of time staring at the hallucinating and psychedelic colours of the seti@home software. This software was revolutionary and, I guess naively, the inspiration for many distributed data sharing technologies popular now. But unlike being a platform for downloading audiovisual entertainment data, seti@home was a platform for downloading data coming out of radio telescopes. As a seti@home user, you would provide your spare CPU cycles to crunch the downloaded radio data and examine it for any strong signals, hopefully from a far and distant alien civilization.
 
-{% comment %} image missing: images/writing/helping-out-in-the-search-for-aliens/2.png {% endcomment %}
+<figure>
+    <img src="/images/writing/helping-out-in-the-search-for-aliens/2.png" alt="The Green Bank radio telescope" loading="lazy">
+    <figcaption>The Greenbank telescope (US)</figcaption>
+</figure>
 
 Fast-forward to the modern era, the Search for ExtraTerrestrial Intelligence is still going strong. Recently the Berkeley SETI Research Center got a substantial financial boost in means of a \$100 million donation from the venture capitalist and physicist Yuri Milner. This contribution is enough money to keep the project going for at least ten more years. The money is used for paying for telescope time, storing the resulting data and finally analyzing the radio data. This specific SETI project got the name ‘[Breakthrough Listen](https://breakthroughinitiatives.org/initiative/1)’.
 
@@ -23,7 +30,9 @@ Let me explain a bit how things typically work in radio astronomy. Let’s say y
 
 For Breakthrough Listen this works slightly different. The project has a computer cluster with massive compute power on each site, ready to process the data. The telescopes have a fixed number of hours dedicated to the search for aliens, and the cluster directly crunches the data.
 
-{% comment %} image missing: images/writing/helping-out-in-the-search-for-aliens/3.png {% endcomment %}
+<figure>
+    <img src="/images/writing/helping-out-in-the-search-for-aliens/3.png" alt="Pulsar search plots" loading="lazy">
+</figure>
 
 The typical Alien search strategy is very similar to that of [pulsar](https://en.wikipedia.org/wiki/Pulsar) research. Pulsars are highly magnetized neutron stars or white dwarfs that emit a beam of electromagnetic radiation with a high frequency. It is assumed that if aliens want to be found and communicate with us, they initially would do so by pulsating or irregular signals. These type of signals are the easiest to pick up in a survey from another planet far away.
 

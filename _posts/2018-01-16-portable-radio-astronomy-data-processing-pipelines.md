@@ -3,6 +3,7 @@ title: "Portable radio astronomy data processing pipelines"
 date: 2018-01-16 08:21:16 +0000
 description: "Using CWL, KERN, Docker, Singularity and Slurm to run the same radio astronomy pipeline on a laptop and on a supercomputer."
 tags: [Radio astronomy, CWL, KERN]
+image: /images/writing/portable-radio-astronomy-data-processing-pipelines/1.jpg
 original_name: Medium
 original_url: https://medium.com/@gijzelaerr/portable-radio-astronomy-data-processing-pipelines-4e6ba8b00ca3
 ---
@@ -16,7 +17,10 @@ My contribution to the project was:
 - Take three radio astronomy data reduction pipelines and make these ‘portable’
 - Run and evaluate these pipelines on various platforms, from MacBook to cloud infrastructure and from a single server to supercomputer.
 
-{% comment %} image missing: images/writing/portable-radio-astronomy-data-processing-pipelines/1.png {% endcomment %}
+<figure>
+    <img src="/images/writing/portable-radio-astronomy-data-processing-pipelines/1.jpg" alt="The LOFAR telescope core seen from the air" loading="lazy">
+    <figcaption>The LOFAR telescope core in the Netherland</figcaption>
+</figure>
 
 So, what exactly is a data reduction pipeline? Such a pipeline is nothing more than a chain (or a DAG, a Directed Acyclic Graph) of connected software programs that each take data as an input, do some processing and then forward this processed data to a next step until the final data product is computed. This final product data often is supporting evidence which a scientist can use to support his or her work. The word ‘reduction’ refers to the volume of data passing through the pipeline, which typically would be reduced. In the case of radio astronomy, the datasets are huge, a single observation can be several terabytes in size.
 
@@ -28,11 +32,17 @@ First of all, this is a challenging problem since it can be difficult to install
 
 We have enhanced three pipelines. The first pipeline is [Prefactor](https://github.com/lofar-astron/prefactor) which is used for performing the first calibration of LOFAR data. Our altered version of this pipeline has its own [Github repository](https://github.com/EOSC-LOFAR/prefactor-cwl).
 
-{% comment %} image missing: images/writing/portable-radio-astronomy-data-processing-pipelines/2.png {% endcomment %}
+<figure>
+    <img src="/images/writing/portable-radio-astronomy-data-processing-pipelines/2.png" alt="Presto plots of a detected pulsar" loading="lazy">
+    <figcaption>Example of a pulsar found with Presto</figcaption>
+</figure>
 
 The second pipeline is based on the [Presto](https://www.cv.nrao.edu/~sransom/presto/) [beginners tutorial](https://www.cv.nrao.edu/~sransom/PRESTO_search_tutorial.pdf). Presto is a framework to search for pulsars in radio frequency datasets. Since the Presto tutorial has some manual steps we have split this pipeline into two parts. The project files can be found in a [Github repository](https://github.com/EOSC-LOFAR/presto-cwl) also.
 
-{% comment %} image missing: images/writing/portable-radio-astronomy-data-processing-pipelines/3.png {% endcomment %}
+<figure>
+    <img src="/images/writing/portable-radio-astronomy-data-processing-pipelines/3.png" alt="Diagram of the Spiel simulation pipeline" loading="lazy">
+    <figcaption>Spiel, the radio simulation pipeline</figcaption>
+</figure>
 
 The final pipeline is called [Spiel](https://github.com/gijzelaerr/spiel). Spiel is a radio telescope simulator, which generates ‘dirty’ images from an input image. Basically, it is a telescope calibration in reverse. Where normally during calibration you try to remove or reduce the artefacts introduced by the telescope itself, this pipeline introduces these artefacts in a ‘clean’ image. This can be very useful to generate a lot of data in a controlled way based on a ‘ground truth’ which can be used to develop and verify new algorithms to calibrate the telescope.
 
@@ -67,7 +77,10 @@ If you are using Docker, uDocker, or Singularity, you can use our KERN base imag
 
 Next, we need to pick a method to tie our software together. As described earlier, we want to model our workflow as a DAG. There are [countless frameworks](https://s.apache.org/existing-workflow-systems) to do this, and naively I also made my own called [Kliko](https://github.com/gijzelaerr/kliko). While developing Kliko I stumbled upon [Common Workflow Language](http://www.commonwl.org/) (CWL) project. Although I did not compare all frameworks available, I really enjoyed working with CWL, since it shares many ideas and concepts with Kliko. I also found that CWL was much more mature, developed and had a greater user base. What I also like about CWL is that it actually isn’t a framework, it is a *standard*. There are various (open source) workflow engines that have support for the CWL syntax. This makes CWL satisfy our flexibility requirement and makes a vendor lock-in much less likely.
 
-{% comment %} image missing: images/writing/portable-radio-astronomy-data-processing-pipelines/4.png {% endcomment %}
+<figure>
+    <img src="/images/writing/portable-radio-astronomy-data-processing-pipelines/4.png" alt="Diagram of the Prefactor CWL pipeline" loading="lazy">
+    <figcaption>The Prefactor CWL pipeline, visualised with Rabix and coloured by hand</figcaption>
+</figure>
 
 There are various workflow engines that support CWL. For example the [CWL reference implementation](https://github.com/common-workflow-language/cwltool), which is always up to date with the latest specification but doesn’t do more complex tasks like parallelisation of jobs or support external scheduler backends. Then there is the open source Python-based [Toil](https://toil.readthedocs.io), a complete but still lean implementation that *does* support parallelisation and scheduling. Also necessary to mention is [Arvados](https://arvados.org/), an all-in-one workflow management platform. There is also the [Rabix](http://rabix.io/) executor and its companion Rabix composer which has a good-looking user interface to create and modify CWL projects. Other workflow engines like [Pachyderm](https://github.com/pachyderm/pachyderm/issues/1310) are discussing adding support for CWL.
 
@@ -147,7 +160,10 @@ The SURFsara HPC cloud environment is an [OpenNebula](https://opennebula.org/) c
 
 For our experiments we kept it simple, we’ve set up a three node cluster, where one of the nodes was designated as a master controller. Normally for the sake of reliability, you would set up two or more control servers, but that was currently not of our interest. We have [automated the creation](https://github.com/EOSC-LOFAR/ansible) and populating of our mini cluster using the cloud API and [Ansible](https://www.ansible.com/). The choice for Ansible was arbitrary, there are many other tools like Chef, Puppet or CFEngine available that solve the same or a similar job. Since we are already going to evaluate [Slurm](https://slurm.schedmd.com/) as a scheduling backend on Cartesius we decided to try to set up a [Mesos](https://mesos.apache.org/) cluster. Our scripts set up a Mesos cluster from scratch, and we can submit a CWL job to the Mesos. Unfortunately, [we got stuck there](https://github.com/EOSC-LOFAR/prefactor-cwl/issues/20), somehow the eventual job does not run. We didn’t have enough time left to fully investigate this issue, so we, unfortunately, do not have any benchmarking results for Mesos.
 
-{% comment %} image missing: images/writing/portable-radio-astronomy-data-processing-pipelines/5.png {% endcomment %}
+<figure>
+    <img src="/images/writing/portable-radio-astronomy-data-processing-pipelines/5.jpg" alt="The Cartesius supercomputer" loading="lazy">
+    <figcaption>Cartesius, the Dutch national supercomputer at SURFsara</figcaption>
+</figure>
 
 Our final evaluated platform is Cartesius, the Dutch national supercomputer. This computer runs bullx Linux, and has a total of about 50.000 CPU cores. Like various modern supercomputers, this computer is more like a cluster of Intel nodes with fast interconnected and attached storage. To submit jobs to Cartesius you log in to a login node, from where you use Slurm to submit your compute job to the job queue, from where the scheduler will take care of starting and monitoring the execution. For this pilot, we were granted 500.000 CPU hours on this machine.
 

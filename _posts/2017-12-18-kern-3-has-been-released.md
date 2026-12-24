@@ -3,15 +3,22 @@ title: "KERN-3 has been released"
 date: 2017-12-18 11:46:05 +0000
 description: "A new release of KERN, the set of radio astronomy packages for Ubuntu LTS."
 tags: [Radio astronomy, KERN]
+image: /images/writing/kern-3-has-been-released/1.jpg
 original_name: Medium
 original_url: https://medium.com/@gijzelaerr/kern-3-has-been-released-a6ff0f92fb12
 ---
 
-{% comment %} image missing: images/writing/kern-3-has-been-released/1.jpg {% endcomment %}
+<figure>
+    <img src="/images/writing/kern-3-has-been-released/1.jpg" alt="MeerKAT radio telescope dishes in South Africa" loading="lazy">
+    <figcaption>The MeerKAT array in South Africa</figcaption>
+</figure>
 
 It happened already a couple of weeks ago, but the SKA South Africa team has made a new KERN release. KERN is a bi-annually released set of radio astronomy packages, targeted at the Ubuntu LTS platform. These packages are used to analyse and process data coming out of radio telescopes like [MeerKAT](http://www.ska.ac.za/gallery/meerkat/) and [LOFAR](http://www.lofar.org/). We bundle a fixed set of these tools together so it becomes easier to set up a consistent and tidy data reduction environment. Next to the packages we supply tooling for easy creation of containers for for example Docker and Singularity.
 
-{% comment %} image missing: images/writing/kern-3-has-been-released/2.png {% endcomment %}
+<figure>
+    <img src="/images/writing/kern-3-has-been-released/2.png" alt="Radio image of a galaxy with two bright lobes and a dot in the centre" loading="lazy">
+    <figcaption>Part of the MeerKAT First Light image. This image shows a “Fanaroff-Riley Class 2” (FR2) object: a massive black hole in the distant universe (matter falling into it produces the bright dot at the center) launching jets of powerful electrons moving at close to the speed of light that emit radio waves detected with MeerKAT’s sharp view of the radio sky (thin lines connecting the central dot to the brighter lobes of radio emission).</figcaption>
+</figure>
 
 If you have Ubuntu 16.04 installed you can directly start using KERN-3 by enabling the repository:
 
