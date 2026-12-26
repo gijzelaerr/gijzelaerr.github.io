@@ -1,0 +1,26 @@
+# News for the "What's new" list on the landing page: releases, music and so on.
+# Blog posts are added by themselves, so don't list them here. The page shows the
+# five newest of both together; order in this file does not matter.
+- date: 2026-12-26
+  kind: Release
+  title: python-snap7 3.9.1
+  text: Bug fixes for the Python library for Siemens S7 PLCs.
+  url: https://github.com/gijzelaerr/python-snap7/releases/tag/3.9.1
+
+- date: 2026-12-24
+  kind: Music
+  title: My music is on this site
+  text: 35 electronic tracks, to play right here.
+  url: /music/
+
+- date: 2026-12-21
+  kind: Release
+  title: snelkat 0.7.0
+  text: The radio astronomy tool, now under its new name.
+  url: https://github.com/gijzelaerr/snelkat/releases/tag/v0.7.0
+
+- date: 2026-12-09
+  kind: Release
+  title: s7commplus 0.9.0
+  text: The Python library for newer Siemens PLCs.
+  url: https://github.com/gijzelaerr/s7commplus-python/releases/tag/v0.9.0

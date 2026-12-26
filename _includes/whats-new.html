@@ -1,0 +1,31 @@
+{%- comment -%}
+The five newest items from the blog posts and _data/news.yml together.
+Each key is "date|source|index", so sorting the keys sorts by date.
+{%- endcomment -%}
+{%- capture keys -%}
+{%- for post in site.posts limit: 5 -%}{{ post.date | date: "%Y-%m-%d" }}|post|{{ forloop.index0 }},{%- endfor -%}
+{%- for item in site.data.news -%}{{ item.date | date: "%Y-%m-%d" }}|news|{{ forloop.index0 }},{%- endfor -%}
+{%- endcapture -%}
+{%- assign keys = keys | split: "," | sort | reverse -%}
+<section class="whats-new" aria-labelledby="whats-new-label">
+    <h2 class="clients-label" id="whats-new-label">What's new</h2>
+    <ol class="whats-new-list">
+        {%- for key in keys limit: 5 -%}
+        {%- assign parts = key | split: "|" -%}
+        {%- assign i = parts[2] | plus: 0 -%}
+        {%- if parts[1] == "post" -%}
+        {%- assign item = site.posts[i] -%}{%- assign kind = "Post" -%}{%- assign text = item.description -%}
+        {%- else -%}
+        {%- assign item = site.data.news[i] -%}{%- assign kind = item.kind -%}{%- assign text = item.text -%}
+        {%- endif -%}
+        {%- assign start = item.url | slice: 0, 4 %}
+        <li>
+            <a href="{{ item.url }}"{% if start == "http" %} target="_blank" rel="noopener"{% endif %}>
+                <time datetime="{{ parts[0] }}">{{ parts[0] | date: "%-d %b %Y" }}</time>
+                <span class="whats-new-kind">{{ kind | escape }}</span>
+                <span class="whats-new-body"><span class="whats-new-title">{{ item.title | escape }}</span> <span class="whats-new-text">{{ text | escape }}</span></span>
+            </a>
+        </li>
+        {%- endfor %}
+    </ol>
+</section>
