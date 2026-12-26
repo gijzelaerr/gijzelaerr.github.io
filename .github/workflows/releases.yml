@@ -1,0 +1,43 @@
+name: Update releases
+
+# Keeps the releases in the "What's new" list on the landing page up to date.
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - _data/releases.json
+      - .github/scripts/update_releases.py
+      - .github/workflows/releases.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: update-releases
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: master
+      - run: python3 .github/scripts/update_releases.py _data/releases.json
+      - name: Publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "No new releases."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the latest releases"
+          git push
+          # A push with this token does not start a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
