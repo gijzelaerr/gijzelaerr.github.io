@@ -1,23 +1,146 @@
 [
   {
-    "pypi": "python-snap7",
+    "name": "python-snap7",
+    "repo": "gijzelaerr/python-snap7",
     "text": "The Python library for Siemens S7 PLCs.",
-    "url": "https://github.com/gijzelaerr/python-snap7/releases/tag/{version}",
+    "tag": "3.9.1",
     "version": "3.9.1",
     "date": "2026-12-26"
   },
   {
-    "pypi": "snelkat",
+    "name": "snelkat",
+    "repo": "gijzelaerr/snelkat",
     "text": "Radio astronomy, from raw data to calibrated image.",
-    "url": "https://github.com/gijzelaerr/snelkat/releases/tag/v{version}",
+    "tag": "v0.7.0",
     "version": "0.7.0",
     "date": "2026-12-21"
   },
   {
-    "pypi": "s7commplus",
+    "name": "s7commplus",
+    "repo": "gijzelaerr/s7commplus-python",
     "text": "The Python library for newer Siemens PLCs.",
-    "url": "https://github.com/gijzelaerr/s7commplus-python/releases/tag/v{version}",
+    "tag": "v0.11.0",
     "version": "0.11.0",
     "date": "2026-12-25"
+  },
+  {
+    "name": "s7-c",
+    "repo": "gijzelaerr/s7-c",
+    "family": "Classic S7 ports",
+    "language": "C and C++",
+    "tag": "v0.2.0",
+    "version": "0.2.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7-go",
+    "repo": "gijzelaerr/s7-go",
+    "family": "Classic S7 ports",
+    "language": "Go",
+    "tag": "v0.2.0",
+    "version": "0.2.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7-rust",
+    "repo": "gijzelaerr/s7-rust",
+    "family": "Classic S7 ports",
+    "language": "Rust"
+  },
+  {
+    "name": "s7-java",
+    "repo": "gijzelaerr/s7-java",
+    "family": "Classic S7 ports",
+    "language": "Java"
+  },
+  {
+    "name": "s7-dotnet",
+    "repo": "gijzelaerr/s7-dotnet",
+    "family": "Classic S7 ports",
+    "language": "C#",
+    "tag": "v0.2.0",
+    "version": "0.2.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7-node",
+    "repo": "gijzelaerr/s7-node",
+    "family": "Classic S7 ports",
+    "language": "TypeScript",
+    "tag": "v0.1.0",
+    "version": "0.1.0",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "s7-lean",
+    "repo": "gijzelaerr/s7-lean",
+    "family": "Classic S7 ports",
+    "language": "Lean",
+    "tag": "v0.6.0",
+    "version": "0.6.0",
+    "date": "2026-12-23"
+  },
+  {
+    "name": "s7commplus-c",
+    "repo": "gijzelaerr/s7commplus-c",
+    "family": "S7CommPlus ports",
+    "language": "C and C++",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7commplus-go",
+    "repo": "gijzelaerr/s7commplus-go",
+    "family": "S7CommPlus ports",
+    "language": "Go",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7commplus-rust",
+    "repo": "gijzelaerr/s7commplus-rust",
+    "family": "S7CommPlus ports",
+    "language": "Rust",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7commplus-java",
+    "repo": "gijzelaerr/s7commplus-java",
+    "family": "S7CommPlus ports",
+    "language": "Java",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7commplus-dotnet",
+    "repo": "gijzelaerr/s7commplus-dotnet",
+    "family": "S7CommPlus ports",
+    "language": "C#",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "s7commplus-node",
+    "repo": "gijzelaerr/s7commplus-node",
+    "family": "S7CommPlus ports",
+    "language": "TypeScript",
+    "tag": "v0.1.0",
+    "version": "0.1.0",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "s7commplus-lean",
+    "repo": "gijzelaerr/s7commplus-lean",
+    "family": "S7CommPlus ports",
+    "language": "Lean",
+    "tag": "v0.3.0",
+    "version": "0.3.0",
+    "date": "2026-12-23"
   }
 ]

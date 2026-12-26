@@ -1,19 +1,22 @@
 {%- comment -%}
-The five newest items from the blog posts, the latest release of each project
+The seven newest items from the blog posts, the latest release of each project
 in _data/releases.json, the newest song and _data/news.yml together.
+Ports with the same family in releases.json share one line.
 Each key is "date|source|index", so sorting the keys sorts by date.
 {%- endcomment -%}
 {%- capture keys -%}
 {%- for post in site.posts limit: 5 -%}{{ post.date | date: "%Y-%m-%d" }}|post|{{ forloop.index0 }},{%- endfor -%}
 {%- for item in site.data.news -%}{{ item.date | date: "%Y-%m-%d" }}|news|{{ forloop.index0 }},{%- endfor -%}
-{%- for item in site.data.releases -%}{%- if item.version -%}{{ item.date }}|package|{{ forloop.index0 }},{%- endif -%}{%- endfor -%}
+{%- for item in site.data.releases -%}{%- if item.version and item.family == nil -%}{{ item.date }}|package|{{ forloop.index0 }},{%- endif -%}{%- endfor -%}
+{%- assign families = site.data.releases | where_exp: "p", "p.family" | group_by: "family" -%}
+{%- for family in families -%}{%- assign newest = family.items | where_exp: "p", "p.date" | sort: "date" | last -%}{%- if newest -%}{{ newest.date }}|ports|{{ forloop.index0 }},{%- endif -%}{%- endfor -%}
 {%- assign song = site.data.tracks | sort: "date" | last -%}{{ song.date }}|song|0
 {%- endcapture -%}
 {%- assign keys = keys | split: "," | sort | reverse -%}
 <section class="whats-new" aria-labelledby="whats-new-label">
     <h2 class="clients-label" id="whats-new-label">What's new</h2>
     <ol class="whats-new-list">
-        {%- for key in keys limit: 5 -%}
+        {%- for key in keys limit: 7 -%}
         {%- assign parts = key | split: "|" -%}
         {%- assign i = parts[2] | plus: 0 -%}
         {%- case parts[1] -%}
@@ -22,8 +25,11 @@ Each key is "date|source|index", so sorting the keys sorts by date.
         {%- assign title = item.title -%}{%- assign text = item.description -%}{%- assign url = item.url -%}
         {%- when "package" -%}
         {%- assign item = site.data.releases[i] -%}{%- assign kind = "Release" -%}
-        {%- assign title = item.pypi | append: " " | append: item.version -%}{%- assign text = item.text -%}
-        {%- assign url = item.url | replace: "{version}", item.version -%}
+        {%- assign title = item.name | append: " " | append: item.version -%}{%- assign text = item.text -%}
+        {%- assign url = "https://github.com/" | append: item.repo | append: "/releases/tag/" | append: item.tag -%}
+        {%- when "ports" -%}
+        {%- assign item = families[i] -%}{%- assign kind = "Release" -%}
+        {%- assign title = item.name -%}{%- assign url = "/projects/#s7-ports" -%}
         {%- when "song" -%}
         {%- assign kind = "Music" -%}{%- assign title = song.title -%}{%- assign text = "A new song to play." -%}
         {%- assign url = "/music/#" | append: song.slug -%}
@@ -32,12 +38,17 @@ Each key is "date|source|index", so sorting the keys sorts by date.
         {%- assign title = item.title -%}{%- assign text = item.text -%}{%- assign url = item.url -%}
         {%- endcase -%}
         {%- assign start = url | slice: 0, 4 %}
-        <li>
-            <a href="{{ url }}"{% if start == "http" %} target="_blank" rel="noopener"{% endif %}>
-                <time datetime="{{ parts[0] }}">{{ parts[0] | date: "%-d %b %Y" }}</time>
-                <span class="whats-new-kind">{{ kind | escape }}</span>
-                <span class="whats-new-body"><span class="whats-new-title">{{ title | escape }}</span> <span class="whats-new-text">{{ text | escape }}</span></span>
-            </a>
+        <li class="whats-new-row">
+            <time datetime="{{ parts[0] }}">{{ parts[0] | date: "%-d %b %Y" }}</time>
+            <span class="whats-new-kind">{{ kind | escape }}</span>
+            <span class="whats-new-body">
+                <a class="whats-new-title" href="{{ url }}"{% if start == "http" %} target="_blank" rel="noopener"{% endif %}>{{ title | escape }}</a>
+                {% if parts[1] == "ports" -%}
+                <span class="whats-new-text">{% for port in item.items %}{% include release-link.html project=port label=port.language %}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>
+                {%- else -%}
+                <span class="whats-new-text">{{ text | escape }}</span>
+                {%- endif %}
+            </span>
         </li>
         {%- endfor %}
     </ol>

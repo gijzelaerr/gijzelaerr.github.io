@@ -4,7 +4,7 @@
 # - releases: the list reads _data/releases.json, which is updated every day
 #   by .github/workflows/releases.yml
 # - songs: the list shows the newest one in _data/tracks.json, by "date"
-# The page shows the five newest of everything together.
+# The page shows the seven newest of everything together.
 - date: 2026-12-24
   kind: Music
   title: My music is on this site

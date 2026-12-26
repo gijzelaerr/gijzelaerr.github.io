@@ -501,14 +501,14 @@ hr {
     padding: 0;
     border-bottom: 1px solid var(--paper-12);
 }
-.whats-new-list a {
+.whats-new-row {
+    position: relative;
     display: grid;
     grid-template-columns: 110px 80px 1fr;
     gap: 0.2rem 1.25rem;
     align-items: baseline;
     padding: 0.8rem 0;
     border-top: 1px solid var(--paper-12);
-    text-decoration: none;
 }
 .whats-new-list time,
 .whats-new-kind {
@@ -524,11 +524,16 @@ hr {
     font-weight: 500;
     line-height: 1.3;
     margin-right: 0.6rem;
+    text-decoration: none;
 }
+/* The whole row is clickable; links in the text stay on top. */
+.whats-new-title::after { content: ""; position: absolute; inset: 0; }
+.whats-new-text a { position: relative; z-index: 1; white-space: nowrap; color: var(--paper-80); }
+.whats-new-text a:hover { color: var(--signal-hi); }
 .whats-new-text { font-size: 0.92rem; color: var(--paper-60); }
 
 @media (max-width: 640px) {
-    .whats-new-list a { grid-template-columns: auto 1fr; }
+    .whats-new-row { grid-template-columns: auto 1fr; }
     .whats-new-body { grid-column: 1 / -1; }
     .whats-new-text { display: block; }
 }
@@ -2004,3 +2009,6 @@ hr {
     .player-title { flex-basis: 7rem; }
 }
 .music .page-section-heading::before { white-space: nowrap; }
+
+/* Keep a linked heading clear of the fixed nav. */
+.entry-title[id], .page-section-heading[id] { scroll-margin-top: calc(var(--nav-h) + 1.5rem); }

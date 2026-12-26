@@ -2,6 +2,9 @@
 ---
 
 {% include header.html %}
+{% assign releases = site.data.releases %}
+{% assign snelkat = releases | where: "name", "snelkat" | first %}
+{% assign snap7 = releases | where: "name", "python-snap7" | first %}
 
 <article class="page">
 
@@ -18,7 +21,7 @@
                 <p class="entry-title"><a href="https://github.com/gijzelaerr/snelkat" target="_blank" rel="noopener">snelkat</a></p>
                 <p>I want snelkat to become the home for agentic radio astronomy, from first steps to science-grade images. It takes a MeerKAT Measurement Set from raw visibilities to a calibrated image: flagging, calibration, self-calibration and imaging on one Rust core, driven from Python (<code>import snel</code>) and one command line. <code>pip install snelkat</code> gives one wheel for Linux, macOS and Windows, with no CASA, casacore or containers needed.</p>
                 <p>It ports the solver from QuartiCal, the flagging strategies from Tricolour, CARACal's calibration terms, the gridders from WSClean and ducc0, and a reader and writer for casacore tables. Each port has to reproduce the original before it counts: QuartiCal's solver to 1.4e-15, identical Tricolour flags, a casacore table writer that is byte-identical to casacore 3.8.1. Output is bit-identical from 1 to 16 threads. There is also a new imager, GeMClean, and a set of Lean proofs about CLEAN.</p>
-                <p>snelkat is also an experiment in working fully agentic. It is built by a fleet of AI agents (Claude, Codex and Antigravity) that run in parallel on my workstation, a 36-core university server and a GPU. A coordinator agent hands out work, keeps every host busy, restarts work that died, gates each merge on CI and writes every result into a research log. In three months that produced about 4,800 commits, 130,000 lines of Rust, more than 500 research notes and six releases (v0.6.0 in December 2026).</p>
+                <p>snelkat is also an experiment in working fully agentic. It is built by a fleet of AI agents (Claude, Codex and Antigravity) that run in parallel on my workstation, a 36-core university server and a GPU. A coordinator agent hands out work, keeps every host busy, restarts work that died, gates each merge on CI and writes every result into a research log. In three months that produced about 4,800 commits, 130,000 lines of Rust, more than 500 research notes and seven releases. The latest is {{ snelkat.version }}, from {{ snelkat.date | date: "%-d %B %Y" }}.</p>
                 <p>It is a tested research tool, not yet a validated replacement for CARACal, and it claims no novelty. Several research questions ended in a null result, and those are written up just like the ones that worked. <a href="https://snelkat.github.io/docs/" target="_blank" rel="noopener">Documentation and tutorials</a> · <a href="https://github.com/gijzelaerr/snelkat/tree/main/research" target="_blank" rel="noopener">research log</a>.</p>
                 <div class="entry-tags"><span class="entry-tag">Rust</span><span class="entry-tag">Python</span><span class="entry-tag">Lean 4</span><span class="entry-tag">agents</span></div>
             </div>
@@ -50,7 +53,7 @@
         <li class="entry">
             <div class="entry-date">2013<br>to now</div>
             <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> 3.8</p>
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> {{ snap7.version }}</p>
                 <p>The open-source Python library for Siemens S7 PLCs that I have maintained since 2013: 889 stars, about 160,000 downloads a month, used in water treatment and industry. Since 2026 it no longer wraps the snap7 C library: it is pure Python with no native dependencies. It speaks the classic S7 protocol; for everything newer there is s7commplus. I told the story of maintaining it without owning a PLC at PyConZA 2024.</p>
                 <div class="entry-tags"><span class="entry-tag">Python</span></div>
             </div>
@@ -68,9 +71,15 @@
         <li class="entry">
             <div class="entry-date">Dec 2026</div>
             <div class="entry-body">
-                <p class="entry-title">S7CommPlus in four more languages</p>
-                <p>Agents ported s7commplus to <a href="https://github.com/gijzelaerr/s7commplus-c" target="_blank" rel="noopener">C with a C++ wrapper</a>, <a href="https://github.com/gijzelaerr/s7commplus-go" target="_blank" rel="noopener">Go</a>, <a href="https://github.com/gijzelaerr/s7commplus-java" target="_blank" rel="noopener">Java</a> and <a href="https://github.com/gijzelaerr/s7commplus-rust" target="_blank" rel="noopener">Rust</a>. Each is a dependency-free client with plain, SessionKey and TLS sessions, tags by name, subscriptions and alarms, and each decodes the same shared conformance corpus as the Lean version. They are tested against the s7commplus emulator so far, not yet against real PLCs.</p>
-                <div class="entry-tags"><span class="entry-tag">C</span><span class="entry-tag">Go</span><span class="entry-tag">Java</span><span class="entry-tag">Rust</span></div>
+                <p class="entry-title" id="s7-ports">Both S7 protocols in six more languages</p>
+                <p>Agents ported python-snap7 and s7commplus to C (with a C++ wrapper), Go, Rust, Java, C# and TypeScript. Every port is checked against the same conformance corpus as the Lean versions below. They are young: tested against the Python emulators, and on real S7-1200 and S7-1500 PLCs for reading only.</p>
+                {% assign families = releases | where_exp: "p", "p.family" | group_by: "family" %}
+                <ul>
+                    {% for family in families %}
+                    <li>{{ family.name }}: {% assign ports = family.items | where_exp: "p", "p.language != 'Lean'" %}{% for port in ports %}{% include release-link.html project=port label=port.language %}{% unless forloop.last %}, {% endunless %}{% endfor %}.</li>
+                    {% endfor %}
+                </ul>
+                <div class="entry-tags"><span class="entry-tag">C</span><span class="entry-tag">Go</span><span class="entry-tag">Rust</span><span class="entry-tag">Java</span><span class="entry-tag">C#</span><span class="entry-tag">TypeScript</span></div>
             </div>
         </li>
 

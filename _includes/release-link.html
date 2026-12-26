@@ -1,0 +1,2 @@
+{%- assign p = include.project -%}
+<a href="https://github.com/{{ p.repo }}{% if p.tag %}/releases/tag/{{ p.tag }}{% endif %}" target="_blank" rel="noopener">{{ include.label | escape }}{% if p.version %} {{ p.version }}{% endif %}</a>
