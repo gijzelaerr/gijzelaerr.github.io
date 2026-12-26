@@ -10,9 +10,18 @@
 
     <p class="page-eyebrow">File · Works &amp; Side-Projects</p>
     <h1 class="page-title">Projects<span class="accent-dot">.</span></h1>
-    <p class="page-subtitle">Things I have built, newest first. It is not complete. The rest is on <a href="https://github.com/gijzelaerr" target="_blank" rel="noopener">GitHub</a>.</p>
+    <p class="page-subtitle">Things I have built, by topic, newest first. It is not complete. The rest is on <a href="https://github.com/gijzelaerr" target="_blank" rel="noopener">GitHub</a>.</p>
 
-    <h2 class="page-section-heading" data-num="2026">Present</h2>
+    <nav class="topic-nav" aria-label="Topics">
+        <a href="#radio-astronomy">Radio astronomy</a>
+        <a href="#siemens-plcs">Siemens PLCs</a>
+        <a href="#music">Music</a>
+        <a href="#ai">AI, language &amp; simulation</a>
+        <a href="#infrastructure">Infrastructure, data &amp; security</a>
+        <a href="#hardware">Hardware &amp; visuals</a>
+    </nav>
+
+    <h2 class="page-section-heading" id="radio-astronomy" data-num="8 items">Radio astronomy</h2>
     <ol class="log">
 
         <li class="entry">
@@ -28,186 +37,12 @@
         </li>
 
         <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/poing" target="_blank" rel="noopener">Poing</a></p>
-                <p>A music workstation built around AI. Drop in a song and Poing shows how it is put together: stems, sections, chords and lyrics. You can then replace any stem or section from a prompt or a reference sample, and play the result with instruments and effects. The models are open and run on your own machine. It is built on <a href="https://github.com/makepad/makepad" target="_blank" rel="noopener">Makepad</a> and in early development. Poing started in 2025 as a MusicGen audio plugin and is named after the classic Dutch track.</p>
-                <div class="entry-tags"><span class="entry-tag">Rust</span><span class="entry-tag">Makepad</span><span class="entry-tag">local AI models</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/omalaka/model" target="_blank" rel="noopener">omalaka</a></p>
-                <p>Open machine translation for Namibian languages. Omalaka is Oshiwambo for "languages". None of the well known translation services or open models handles Oshikwanyama or Oshindonga well. omalaka fine-tunes open models on openly licensed data, starting with those two into English. The pipeline works, but no model is released yet because there is not enough open training data. If you can help with that, please get in touch.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span><span class="entry-tag">PyTorch</span></div>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="S7">Industrial control systems</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2013<br>to now</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> {{ snap7.version }}</p>
-                <p>The open-source Python library for Siemens S7 PLCs that I have maintained since 2013: 889 stars, about 160,000 downloads a month, used in water treatment and industry. Since 2026 it no longer wraps the snap7 C library: it is pure Python with no native dependencies. It speaks the classic S7 protocol; for everything newer there is s7commplus. I told the story of maintaining it without owning a PLC at PyConZA 2024.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7commplus-python" target="_blank" rel="noopener">s7commplus</a></p>
-                <p>A pure Python library for S7CommPlus, the protocol that S7-1200 and S7-1500 PLCs use when the old PUT/GET access is switched off. It does protocol versions V1, V2 (with TLS) and V3, reads and writes optimized data blocks by tag name, has sync and asyncio clients, and ships a server emulator for testing. It is tested against a real S7-1200, an S7-1500 and PLCSIM Advanced. <a href="https://s7commplus.readthedocs.io/" target="_blank" rel="noopener">Documentation</a>.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">Dec 2026</div>
-            <div class="entry-body">
-                <p class="entry-title" id="s7-ports">Both S7 protocols in six more languages</p>
-                <p>Agents ported python-snap7 and s7commplus to C (with a C++ wrapper), Go, Rust, Java, C# and TypeScript. Every port is checked against the same conformance corpus as the Lean versions below. They are young: tested against the Python emulators, and on real S7-1200 and S7-1500 PLCs for reading only.</p>
-                {% assign families = releases | where_exp: "p", "p.family" | group_by: "family" %}
-                <ul>
-                    {% for family in families %}
-                    <li>{{ family.name }}: {% assign ports = family.items | where_exp: "p", "p.language != 'Lean'" %}{% for port in ports %}{% include release-link.html project=port label=port.language %}{% unless forloop.last %}, {% endunless %}{% endfor %}.</li>
-                    {% endfor %}
-                </ul>
-                <div class="entry-tags"><span class="entry-tag">C</span><span class="entry-tag">Go</span><span class="entry-tag">Rust</span><span class="entry-tag">Java</span><span class="entry-tag">C#</span><span class="entry-tag">TypeScript</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-lean" target="_blank" rel="noopener">s7-lean</a> and <a href="https://github.com/gijzelaerr/s7commplus-lean" target="_blank" rel="noopener">s7commplus-lean</a></p>
-                <p>Both protocols again in Lean 4, with machine-checked properties for the parts that are easy to get wrong: round trips, exact lengths and exactly which bytes each decoder accepts. The s7commplus-lean client reads, writes and browses real S7-1500 controllers. Its conformance corpus is the reference that every other port is tested against, and running it against the Python libraries shows where they disagree. Along the way I contribute to <a href="https://github.com/pb64-lean/tls13-lean" target="_blank" rel="noopener">tls13-lean</a>, TLS 1.3 in Lean.</p>
-                <div class="entry-tags"><span class="entry-tag">Lean 4</span><span class="entry-tag">formal verification</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2026</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-ground-truth" target="_blank" rel="noopener">s7-ground-truth</a> and <a href="https://github.com/gijzelaerr/ha-s7" target="_blank" rel="noopener">ha-s7</a></p>
-                <p>s7-ground-truth is a TIA Portal project with the values every PLC should return, so that results from different CPUs and firmware can be compared; it has been read and written on S7-300, S7-1200 and S7-1500 test PLCs. ha-s7 is a Home Assistant integration: tags on the PLC show up as sensors, switches and numbers.</p>
-                <div class="entry-tags"><span class="entry-tag">TIA Portal</span><span class="entry-tag">Home Assistant</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">Dec 2026</div>
-            <div class="entry-body">
-                <p class="entry-title">How the S7 work is built</p>
-                <p>Ten public repositories are looked after by an agent sweep: it reads new issues, reviews and merges pull requests, fixes bugs and drafts answers for the community chat. In the 30 days to mid-December that came to nearly 380 merged pull requests of my own. Releases stay a human decision.</p>
-                <div class="entry-tags"><span class="entry-tag">agents</span></div>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2022+">Spotify</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2022 to now</div>
-            <div class="entry-body">
-                <p class="entry-title">Edge &amp; service-mesh infrastructure at Spotify</p>
-                <p>Three teams. Fabric: service mesh, service discovery and authentication between services. ATC, the edge: moving 100+ services to the newer edge platform, AI tooling for production troubleshooting and a Java/Netty prototype to replace the legacy client gateway. Then cloud performance and efficiency: fleet-wide memory rightsizing, automatic JVM tuning by default and self-service JVM profiling.</p>
-                <p>Along the way I learned to work with large numbers of AI agents to do automated and controlled rewrites, scans and mutations at scale. And now and then an incident call at 3 a.m.</p>
-                <div class="entry-tags"><span class="entry-tag">Envoy</span><span class="entry-tag">Java</span><span class="entry-tag">Go</span><span class="entry-tag">Kubernetes</span></div>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2021">News &amp; drones</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2021</div>
-            <div class="entry-body">
-                <p class="entry-title">Recommendation engine at <a href="https://www.dpgmedia.nl/" target="_blank" rel="noopener">DPG Media</a></p>
-                <p>I built the recommendation engine for a then upcoming news app and website for several brands. I was also the product owner for technical debt.</p>
-                <div class="entry-tags"><span class="entry-tag">ML</span><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2021<br>Namibia</div>
-            <div class="entry-body">
-                <a class="entry-video" href="https://www.youtube.com/watch?v=I_dkK9npoaQ" target="_blank" rel="noopener" aria-label="Watch FPV drone footage from Namibia">
-                    <img src="https://i.ytimg.com/vi/I_dkK9npoaQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
-                </a>
-                <p class="entry-title"><a href="https://www.youtube.com/watch?v=I_dkK9npoaQ" target="_blank" rel="noopener">Self-built FPV drones</a></p>
-                <p>I built a few first-person-view drones: soldering the boards, tuning the flight controller and learning to fly without crashing too often. The video was shot over the dunes at Langstrand in Namibia.</p>
-                <div class="entry-tags"><span class="entry-tag">Hardware</span><span class="entry-tag">FPV</span><span class="entry-tag">Drones</span></div>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2020">Databases &amp; clients</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2020</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/MonetDBSolutions/MonetDBe-Python/" target="_blank" rel="noopener">MonetDBe</a></p>
-                <p>An embedded version of MonetDB for Python, with an interface like SQLite and fast exchange of data with NumPy and Pandas.</p>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2020</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/eduvpn/python-eduvpn-client" target="_blank" rel="noopener">eduVPN Linux client</a> 2.0</p>
-                <p>An overhaul of the Linux client and Python API for eduVPN, the VPN for researchers and students.</p>
-            </div>
-        </li>
-
-        <li class="entry">
             <div class="entry-date">2020</div>
             <div class="entry-body">
                 <p class="entry-title"><a href="https://kernsuite.info" target="_blank" rel="noopener">KERN-6</a></p>
                 <p>The sixth release of the KERN suite of radio astronomy software.</p>
             </div>
         </li>
-
-        
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2019">Grid sim &amp; fragrance</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2019</div>
-            <div class="entry-body">
-                <p class="entry-title">Electricity-grid simulation for <a href="https://www.alliander.com" target="_blank" rel="noopener">Alliander</a></p>
-                <p>A simulation of the Dutch electricity grid with realistic usage patterns. It was meant as a testbed for reinforcement learning agents that plan long-term investments. We never got to the deep learning part.</p>
-                <div class="entry-tags"><span class="entry-tag">Simulation</span><span class="entry-tag">RL</span><span class="entry-tag">Python</span></div>
-            </div>
-        </li>
-
-        <li class="entry">
-            <div class="entry-date">2019</div>
-            <div class="entry-body">
-                <p class="entry-title">Algorithmic perfume design for <a href="https://scentronix.com/" target="_blank" rel="noopener">Scentronix</a></p>
-                <p>Collaborative filtering that recommends a perfume recipe based on a personality profile.</p>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2018">Signals &amp; pipelines</h2>
-    <ol class="log">
 
         <li class="entry">
             <div class="entry-date">2018</div>
@@ -241,19 +76,6 @@
             </div>
         </li>
 
-    </ol>
-
-    <h2 class="page-section-heading" data-num="2017">PKI &amp; workflows</h2>
-    <ol class="log">
-
-        <li class="entry">
-            <div class="entry-date">2017</div>
-            <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/arpa2/keehive" target="_blank" rel="noopener">Keehive</a></p>
-                <p>A PKCS #11 library and hosting daemon, part of the <a href="http://www.arpa2.net/" target="_blank" rel="noopener">arpa2</a> project.</p>
-            </div>
-        </li>
-
         <li class="entry">
             <div class="entry-date">2017</div>
             <div class="entry-body">
@@ -263,19 +85,6 @@
         </li>
 
         <li class="entry">
-            <div class="entry-date">2017</div>
-            <div class="entry-body">
-                <p class="entry-title">Cape Town consultancy</p>
-                <p>Computer vision and computational creativity for <a href="https://madewithover.com" target="_blank" rel="noopener">Over</a>. A Python API for live trading on the Johannesburg stock exchange for <a href="https://www.agcapital.co.za/" target="_blank" rel="noopener">AG Capital</a>. And a <a href="https://github.com/gijzelaerr/sqlalchemy-monetdb" target="_blank" rel="noopener">SQLAlchemy dialect</a> for MonetDB.</p>
-            </div>
-        </li>
-
-    </ol>
-
-    <h2 class="page-section-heading" data-num="≤2016">Early work</h2>
-    <ol class="log">
-
-        <li class="entry">
             <div class="entry-date">2016</div>
             <div class="entry-body">
                 <p class="entry-title"><a href="http://kernsuite.info/" target="_blank" rel="noopener">KERN</a> &nbsp;·&nbsp; <a href="https://github.com/gijzelaerr/kliko" target="_blank" rel="noopener">Kliko</a></p>
@@ -283,48 +92,77 @@
             </div>
         </li>
 
+    </ol>
+
+    <h2 class="page-section-heading" id="siemens-plcs" data-num="6 items">Siemens PLCs</h2>
+    {% include s7-table.html %}
+    <ol class="log">
+
         <li class="entry">
-            <div class="entry-date">2015</div>
+            <div class="entry-date">2013<br>to now</div>
             <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-docker-machine" target="_blank" rel="noopener">python-docker-machine</a></p>
-                <p>A Python API for Docker Machine.</p>
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a> {{ snap7.version }}</p>
+                <p>The open-source Python library for Siemens S7 PLCs that I have maintained since 2013: 889 stars, about 160,000 downloads a month, used in water treatment and industry. Since 2026 it no longer wraps the snap7 C library: it is pure Python with no native dependencies. It speaks the classic S7 protocol; for everything newer there is s7commplus. I told the story of maintaining it without owning a PLC at PyConZA 2024.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span></div>
             </div>
         </li>
 
         <li class="entry">
-            <div class="entry-date">2013</div>
+            <div class="entry-date">2026</div>
             <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-snap7" target="_blank" rel="noopener">python-snap7</a></p>
-                <p>A Python wrapper for snap7, the library for talking to Siemens PLCs. Still maintained thirteen years later.</p>
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7commplus-python" target="_blank" rel="noopener">s7commplus</a></p>
+                <p>A pure Python library for S7CommPlus, the protocol that S7-1200 and S7-1500 PLCs use when the old PUT/GET access is switched off. It does protocol versions V1, V2 (with TLS) and V3, reads and writes optimized data blocks by tag name, has sync and asyncio clients, and ships a server emulator for testing. It is tested against a real S7-1200, an S7-1500 and PLCSIM Advanced. <a href="https://s7commplus.readthedocs.io/" target="_blank" rel="noopener">Documentation</a>.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span></div>
             </div>
         </li>
 
         <li class="entry">
-            <div class="entry-date">2012</div>
+            <div class="entry-date">Dec 2026</div>
             <div class="entry-body">
-                <p class="entry-title"><a href="https://www.surffilesender.nl/" target="_blank" rel="noopener">SURFfilesender</a></p>
-                <p>Encryption in the browser, in JavaScript, for the file sharing service of SURF.</p>
+                <p class="entry-title" id="s7-ports">Both S7 protocols in six more languages</p>
+                <p>Agents ported python-snap7 and s7commplus to C (with a C++ wrapper), Go, Rust, Java, C# and TypeScript. Every port is checked against the same conformance corpus as the Lean versions below. The table above has them all. They are young: tested against the Python emulators, and on real S7-1200 and S7-1500 PLCs for reading only.</p>
+                <div class="entry-tags"><span class="entry-tag">C</span><span class="entry-tag">Go</span><span class="entry-tag">Rust</span><span class="entry-tag">Java</span><span class="entry-tag">C#</span><span class="entry-tag">TypeScript</span></div>
             </div>
         </li>
 
         <li class="entry">
-            <div class="entry-date">2012</div>
+            <div class="entry-date">2026</div>
             <div class="entry-body">
-                <a class="entry-video" href="https://www.youtube.com/watch?v=UV9Ib4ci0YI" target="_blank" rel="noopener" aria-label="Watch the CT skull visualisation">
-                    <img src="https://i.ytimg.com/vi/UV9Ib4ci0YI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
-                </a>
-                <p class="entry-title"><a href="https://www.youtube.com/watch?v=UV9Ib4ci0YI" target="_blank" rel="noopener">CT skull visualisation with VTK</a></p>
-                <p>Playing with <a href="https://vtk.org/" target="_blank" rel="noopener">VTK</a> and the DICOM files of a CT scan of my own head.</p>
-                <div class="entry-tags"><span class="entry-tag">VTK</span><span class="entry-tag">DICOM</span><span class="entry-tag">Medical imaging</span></div>
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-lean" target="_blank" rel="noopener">s7-lean</a> and <a href="https://github.com/gijzelaerr/s7commplus-lean" target="_blank" rel="noopener">s7commplus-lean</a></p>
+                <p>Both protocols again in Lean 4, with machine-checked properties for the parts that are easy to get wrong: round trips, exact lengths and exactly which bytes each decoder accepts. The s7commplus-lean client reads, writes and browses real S7-1500 controllers. Its conformance corpus is the reference that every other port is tested against, and running it against the Python libraries shows where they disagree. Along the way I contribute to <a href="https://github.com/pb64-lean/tls13-lean" target="_blank" rel="noopener">tls13-lean</a>, TLS 1.3 in Lean.</p>
+                <div class="entry-tags"><span class="entry-tag">Lean 4</span><span class="entry-tag">formal verification</span></div>
             </div>
         </li>
 
         <li class="entry">
-            <div class="entry-date">2011</div>
+            <div class="entry-date">2026</div>
             <div class="entry-body">
-                <p class="entry-title"><a href="https://github.com/gijzelaerr/pymonetdb" target="_blank" rel="noopener">pymonetdb</a></p>
-                <p>The Python client for <a href="https://www.monetdb.org/" target="_blank" rel="noopener">MonetDB</a>, the open source column store. I wrote it in 2011 as a pure Python driver. MonetDB later adopted it and it is now the official Python interface.</p>
-                <div class="entry-tags"><span class="entry-tag">Python</span><span class="entry-tag">MonetDB</span><span class="entry-tag">DB-API</span></div>
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/s7-ground-truth" target="_blank" rel="noopener">s7-ground-truth</a> and <a href="https://github.com/gijzelaerr/ha-s7" target="_blank" rel="noopener">ha-s7</a></p>
+                <p>s7-ground-truth is a TIA Portal project with the values every PLC should return, so that results from different CPUs and firmware can be compared; it has been read and written on S7-300, S7-1200 and S7-1500 test PLCs. ha-s7 is a Home Assistant integration: tags on the PLC show up as sensors, switches and numbers.</p>
+                <div class="entry-tags"><span class="entry-tag">TIA Portal</span><span class="entry-tag">Home Assistant</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">Dec 2026</div>
+            <div class="entry-body">
+                <p class="entry-title">How the S7 work is built</p>
+                <p>Ten public repositories are looked after by an agent sweep: it reads new issues, reviews and merges pull requests, fixes bugs and drafts answers for the community chat. In the 30 days to mid-December that came to nearly 380 merged pull requests of my own. Releases stay a human decision.</p>
+                <div class="entry-tags"><span class="entry-tag">agents</span></div>
+            </div>
+        </li>
+
+    </ol>
+
+    <h2 class="page-section-heading" id="music" data-num="2 items">Music</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2026</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/poing" target="_blank" rel="noopener">Poing</a></p>
+                <p>A music workstation built around AI. Drop in a song and Poing shows how it is put together: stems, sections, chords and lyrics. You can then replace any stem or section from a prompt or a reference sample, and play the result with instruments and effects. The models are open and run on your own machine. It is built on <a href="https://github.com/makepad/makepad" target="_blank" rel="noopener">Makepad</a> and in early development. Poing started in 2025 as a MusicGen audio plugin and is named after the classic Dutch track.</p>
+                <div class="entry-tags"><span class="entry-tag">Rust</span><span class="entry-tag">Makepad</span><span class="entry-tag">local AI models</span></div>
             </div>
         </li>
 
@@ -339,11 +177,152 @@
             </div>
         </li>
 
+    </ol>
+
+    <h2 class="page-section-heading" id="ai" data-num="5 items">AI, language &amp; simulation</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2026</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/omalaka/model" target="_blank" rel="noopener">omalaka</a></p>
+                <p>Open machine translation for Namibian languages. Omalaka is Oshiwambo for "languages". None of the well known translation services or open models handles Oshikwanyama or Oshindonga well. omalaka fine-tunes open models on openly licensed data, starting with those two into English. The pipeline works, but no model is released yet because there is not enough open training data. If you can help with that, please get in touch.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span><span class="entry-tag">PyTorch</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2021</div>
+            <div class="entry-body">
+                <p class="entry-title">Recommendation engine at <a href="https://www.dpgmedia.nl/" target="_blank" rel="noopener">DPG Media</a></p>
+                <p>I built the recommendation engine for a then upcoming news app and website for several brands. I was also the product owner for technical debt.</p>
+                <div class="entry-tags"><span class="entry-tag">ML</span><span class="entry-tag">Python</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2019</div>
+            <div class="entry-body">
+                <p class="entry-title">Electricity-grid simulation for <a href="https://www.alliander.com" target="_blank" rel="noopener">Alliander</a></p>
+                <p>A simulation of the Dutch electricity grid with realistic usage patterns. It was meant as a testbed for reinforcement learning agents that plan long-term investments. We never got to the deep learning part.</p>
+                <div class="entry-tags"><span class="entry-tag">Simulation</span><span class="entry-tag">RL</span><span class="entry-tag">Python</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2019</div>
+            <div class="entry-body">
+                <p class="entry-title">Algorithmic perfume design for <a href="https://scentronix.com/" target="_blank" rel="noopener">Scentronix</a></p>
+                <p>Collaborative filtering that recommends a perfume recipe based on a personality profile.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2017</div>
+            <div class="entry-body">
+                <p class="entry-title">Cape Town consultancy</p>
+                <p>Computer vision and computational creativity for <a href="https://madewithover.com" target="_blank" rel="noopener">Over</a>. A Python API for live trading on the Johannesburg stock exchange for <a href="https://www.agcapital.co.za/" target="_blank" rel="noopener">AG Capital</a>. And a <a href="https://github.com/gijzelaerr/sqlalchemy-monetdb" target="_blank" rel="noopener">SQLAlchemy dialect</a> for MonetDB.</p>
+            </div>
+        </li>
+
+    </ol>
+
+    <h2 class="page-section-heading" id="infrastructure" data-num="8 items">Infrastructure, data &amp; security</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2022 to now</div>
+            <div class="entry-body">
+                <p class="entry-title">Edge &amp; service-mesh infrastructure at Spotify</p>
+                <p>Three teams. Fabric: service mesh, service discovery and authentication between services. ATC, the edge: moving 100+ services to the newer edge platform, AI tooling for production troubleshooting and a Java/Netty prototype to replace the legacy client gateway. Then cloud performance and efficiency: fleet-wide memory rightsizing, automatic JVM tuning by default and self-service JVM profiling.</p>
+                <p>Along the way I learned to work with large numbers of AI agents to do automated and controlled rewrites, scans and mutations at scale. And now and then an incident call at 3 a.m.</p>
+                <div class="entry-tags"><span class="entry-tag">Envoy</span><span class="entry-tag">Java</span><span class="entry-tag">Go</span><span class="entry-tag">Kubernetes</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2020</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/MonetDBSolutions/MonetDBe-Python/" target="_blank" rel="noopener">MonetDBe</a></p>
+                <p>An embedded version of MonetDB for Python, with an interface like SQLite and fast exchange of data with NumPy and Pandas.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2020</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/eduvpn/python-eduvpn-client" target="_blank" rel="noopener">eduVPN Linux client</a> 2.0</p>
+                <p>An overhaul of the Linux client and Python API for eduVPN, the VPN for researchers and students.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2017</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/arpa2/keehive" target="_blank" rel="noopener">Keehive</a></p>
+                <p>A PKCS #11 library and hosting daemon, part of the <a href="http://www.arpa2.net/" target="_blank" rel="noopener">arpa2</a> project.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2015</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/python-docker-machine" target="_blank" rel="noopener">python-docker-machine</a></p>
+                <p>A Python API for Docker Machine.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2012</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://www.surffilesender.nl/" target="_blank" rel="noopener">SURFfilesender</a></p>
+                <p>Encryption in the browser, in JavaScript, for the file sharing service of SURF.</p>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2011</div>
+            <div class="entry-body">
+                <p class="entry-title"><a href="https://github.com/gijzelaerr/pymonetdb" target="_blank" rel="noopener">pymonetdb</a></p>
+                <p>The Python client for <a href="https://www.monetdb.org/" target="_blank" rel="noopener">MonetDB</a>, the open source column store. I wrote it in 2011 as a pure Python driver. MonetDB later adopted it and it is now the official Python interface.</p>
+                <div class="entry-tags"><span class="entry-tag">Python</span><span class="entry-tag">MonetDB</span><span class="entry-tag">DB-API</span></div>
+            </div>
+        </li>
+
         <li class="entry">
             <div class="entry-date">2008</div>
             <div class="entry-body">
                 <p class="entry-title">perfSONAR NetFlow plugin</p>
                 <p>A NetFlow plugin for <a href="https://www.perfsonar.net/" target="_blank" rel="noopener">perfSONAR</a>.</p>
+            </div>
+        </li>
+
+    </ol>
+
+    <h2 class="page-section-heading" id="hardware" data-num="2 items">Hardware &amp; visuals</h2>
+    <ol class="log">
+
+        <li class="entry">
+            <div class="entry-date">2021<br>Namibia</div>
+            <div class="entry-body">
+                <a class="entry-video" href="https://www.youtube.com/watch?v=I_dkK9npoaQ" target="_blank" rel="noopener" aria-label="Watch FPV drone footage from Namibia">
+                    <img src="https://i.ytimg.com/vi/I_dkK9npoaQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                </a>
+                <p class="entry-title"><a href="https://www.youtube.com/watch?v=I_dkK9npoaQ" target="_blank" rel="noopener">Self-built FPV drones</a></p>
+                <p>I built a few first-person-view drones: soldering the boards, tuning the flight controller and learning to fly without crashing too often. The video was shot over the dunes at Langstrand in Namibia.</p>
+                <div class="entry-tags"><span class="entry-tag">Hardware</span><span class="entry-tag">FPV</span><span class="entry-tag">Drones</span></div>
+            </div>
+        </li>
+
+        <li class="entry">
+            <div class="entry-date">2012</div>
+            <div class="entry-body">
+                <a class="entry-video" href="https://www.youtube.com/watch?v=UV9Ib4ci0YI" target="_blank" rel="noopener" aria-label="Watch the CT skull visualisation">
+                    <img src="https://i.ytimg.com/vi/UV9Ib4ci0YI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                </a>
+                <p class="entry-title"><a href="https://www.youtube.com/watch?v=UV9Ib4ci0YI" target="_blank" rel="noopener">CT skull visualisation with VTK</a></p>
+                <p>Playing with <a href="https://vtk.org/" target="_blank" rel="noopener">VTK</a> and the DICOM files of a CT scan of my own head.</p>
+                <div class="entry-tags"><span class="entry-tag">VTK</span><span class="entry-tag">DICOM</span><span class="entry-tag">Medical imaging</span></div>
             </div>
         </li>
 

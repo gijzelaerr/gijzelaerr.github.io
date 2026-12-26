@@ -1,0 +1,15 @@
+{%- assign s7 = site.data.releases -%}
+{%- assign classic = s7 | where: "family", "Classic S7 ports" -%}
+{%- assign plus = s7 | where: "family", "S7CommPlus ports" -%}
+<table class="matrix">
+    <thead><tr><th scope="col">Language</th><th scope="col">Classic S7</th><th scope="col">S7CommPlus</th></tr></thead>
+    <tbody>
+        {%- assign a = s7 | where: "name", "python-snap7" | first -%}
+        {%- assign b = s7 | where: "name", "s7commplus" | first %}
+        <tr><th scope="row">Python</th><td>{% include release-link.html project=a label=a.name %}</td><td>{% include release-link.html project=b label=b.name %}</td></tr>
+        {%- for a in classic -%}
+        {%- assign b = plus | where: "language", a.language | first %}
+        <tr><th scope="row">{{ a.language }}</th><td>{% include release-link.html project=a label=a.name %}</td><td>{% include release-link.html project=b label=b.name %}</td></tr>
+        {%- endfor %}
+    </tbody>
+</table>
