@@ -39,5 +39,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Update the latest releases"
           git push
-          # A push with this token does not start a Pages build, so ask for one.
+          # Make sure the site is rebuilt, also if a push with this token doesn't do it.
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
