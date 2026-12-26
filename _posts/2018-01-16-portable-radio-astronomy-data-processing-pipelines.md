@@ -244,4 +244,4 @@ That said, all described technologies are Open Source software and can only exis
 Follow us on Twitter:
 
 - [Michael Crusoe](https://twitter.com/biocrusoe)
-- [Gijs Molenaar](https://twitter.com/gijzelaerr)
+- [Gijs Molenaar](https://x.com/DrGeistwerk)
