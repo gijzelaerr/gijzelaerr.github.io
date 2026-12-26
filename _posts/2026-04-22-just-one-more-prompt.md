@@ -4,8 +4,6 @@ date: 2026-04-22 09:09:36 +0000
 description: "Ten weeks of Claude, and what it did to me"
 tags: [AI, Agents]
 image: /images/writing/just-one-more-prompt/1.jpg
-original_name: Substack
-original_url: https://gijsmolenaar.substack.com/p/just-one-more-prompt
 ---
 
 About ten weeks ago I wrote a post on an internal Slack channel at work, trying to put into words something I couldn’t quite sort out. I’d been back from parental leave for two weeks. I’d just started using Claude with MCP integrations for code search, deployments, logs, and tickets, and for the first time I could feel the productivity jump people had been talking about. Things that used to take me a week were taking an afternoon.

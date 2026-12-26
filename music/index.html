@@ -9,7 +9,7 @@ description: "Electronic music by Gijs Molenaar, as Geistwerk."
 
     <p class="page-eyebrow">File · Geistwerk</p>
     <h1 class="page-title">Music<span class="accent-dot">.</span></h1>
-    <p class="page-subtitle">Electronic music I made as Geistwerk, from trackers in the nineties to Ableton later on. Also on <a href="https://soundcloud.com/gijzelaerr" target="_blank" rel="noopener">SoundCloud</a>.</p>
+    <p class="page-subtitle">Electronic music I made as Geistwerk, from trackers in the nineties to Ableton later on.</p>
 
     {% assign dated = site.data.tracks | where_exp: "t", "t.year" | sort: "year" | reverse %}
     {% assign undated = site.data.tracks | where_exp: "t", "t.year == nil" %}

@@ -102,7 +102,7 @@ In September 2025 I opened a pull request called [“Pure native python snap7”
 <figcaption>Commits per year, 429 of 787 in 2026. From the git history of the master branch, 26 December 2026. 56 of the 2026 commits are automatic dependency updates.</figcaption>
 </figure>
 
-I no longer type most of the code. I describe what I want, often by voice, and I steer and decide. I [wrote about working this way](https://gijsmolenaar.substack.com/p/just-one-more-prompt) in April.
+I no longer type most of the code. I describe what I want, often by voice, and I steer and decide. I [wrote about working this way](/writing/just-one-more-prompt/) in April.
 
 When I write “we” from here on, I mean me, the AI agents and whoever was contributing that week.
 
